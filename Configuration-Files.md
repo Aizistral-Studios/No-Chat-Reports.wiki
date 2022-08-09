@@ -1,0 +1,81 @@
+Right now No Chat Reports has a single configuration file - `NoChatReports.json`, which is located in `config` folder of `.minecraft` directory or server installation directory. In the future it is planned to split configuration into server and client files.
+
+# Configuration Options
+
+### <u>**Option:**</u> `demandOnClient`<br>
+**Side:** Server<br>
+**Description:** Makes the server require all joining clients to have No Chat Reports installed.
+
+### <u>**Option:**</u> `demandOnServer`<br>
+**Side:** Client<br>
+**Description:** Prevents the client from joining servers that don't have No Chat Reports installed.
+
+### <u>**Option:**</u> `enableDebugLog`<br>
+**Side:** Both<br>
+**Description:** Enables loggin of certain debug information. This is generally useless for non-developers.
+
+### <u>**Option:**</u> `convertToGameMessage`<br>
+**Side:** Server<br>
+**Description:** Makes the server convert all player messages into system messages. System messages don't have any signatures attached and cannot be reported; on unmodified clients they will display with gray bar to the left.
+
+### <u>**Option:**</u> `showServerSafety`<br>
+**Side:** Client<br>
+**Description:** Allows the client to display server safety status in bottom-right corner of chat screen. The icon is hoverable for additional information:
+
+![image](https://user-images.githubusercontent.com/47505981/183674427-c399846e-09ac-4c22-8734-c52c04192cc9.png)
+
+Currently, there are 3 safety levels:
+1. ✅ **Secure.** The mod has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
+2. ℹ️ **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
+1. ⚠️ **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
+
+### <u>**Option:**</u> `hideRedChatIndicators`<br>
+**Side:** Client<br>
+**Description:** Prevents the client from displaying "Not Secure" indicators, in the form of red bar to the left and `(!)` icon to the right of chat message:
+
+![image](https://user-images.githubusercontent.com/47505981/183674959-f0d6ec40-a60d-4828-a4dc-24018b41a323.png)
+
+### <u>**Option:**</u> `hideYellowChatIndicators`<br>
+**Side:** Client<br>
+**Description:** Prevents the client from displaying "Modified" indicators, in the form of yellow bar to the left and `(?)` icon to the right of chat message:
+
+![image](https://user-images.githubusercontent.com/47505981/183676903-9ec1b2e6-bc95-4998-a898-eae90e9cb370.png)
+
+### <u>**Option:**</u> `hideGrayChatIndicators`<br>
+**Side:** Client<br>
+**Description:** Prevents the client from displaying special indicators for system messages, in the form of gray bar to the left:
+
+![image](https://user-images.githubusercontent.com/47505981/183677320-60dcec60-4871-4cf9-8241-a1be9757f4a5.png)
+
+### <u>**Option:**</u> `hideWarningToast`<br>
+**Side:** Client<br>
+**Description:** Removes a warning toast that is displayed when entering servers with disabled `enforce-secure-profile`:
+
+![image](https://user-images.githubusercontent.com/47505981/183680550-d9bc58f3-f93f-4ee6-bd34-d2879bdfb96a.png)
+
+### <u>**Option:**</u> `alwaysHideReportButton`<br>
+**Side:** Client<br>
+**Description:** Prevents the client from ever showing report button in Social Interactions screen. This is disabled by default, and mod simply makes button inactive on servers that have No Chat Reports installed, adding an explanation to the tooltip of the button.
+
+### <u>**Option:**</u>* `disableTelemetry`<br>
+**Side:** Client<br>
+**Description:** Allows the mod to disable built-in telemetry, similar to how [No Telemetry](https://www.curseforge.com/minecraft/mc-mods/no-telemetry) does.
+
+### <u>**Option:**</u> `showReloadButton`<br>
+**Side:** Client<br>
+**Description:** Adds a button for config reloading to Multiplayer menu:
+![image](https://user-images.githubusercontent.com/47505981/183684884-97aa2a34-84ea-4717-8e8a-dcd81e1ad6f5.png)
+
+### <u>**Option:**</u> `whitelistedServers`<br>
+**Side:** Client<br>
+**Description:** Contains servers for which "Unsafe Server" warning screen should never display. Servers are added to this list automatically when you check "Do not show again for this server" box in that screen. Format is that of a common JSON array, each entry is a string that is formatted as `<server-ip>:<port>`.
+
+# Removed Options
+
+### <u>**Option:**</u> `versionEasterEgg`<br>
+**Side:** Client<br>
+**Description:** In 1.19.1 builds of the mod, was responsible for replacement of "1.19.1" with "1.19.84" in title screen and window title.
+
+### <u>**Option:**</u> `suppressVanillaSecurityNotices`<br>
+**Side:** Client<br>
+**Description:** Formerly combined `hideRedChatIndicators`, `hideYellowChatIndicators`, `hideGrayChatIndicators` and `hideWarningToast` as a single option.
