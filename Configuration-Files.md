@@ -57,7 +57,7 @@ Currently, there are 3 safety levels:
 **Side:** Client<br>
 **Description:** Prevents the client from ever showing report button in Social Interactions screen. This is disabled by default, and mod simply makes button inactive on servers that have No Chat Reports installed, adding an explanation to the tooltip of the button.
 
-### <u>**Option:**</u>* `disableTelemetry`<br>
+### <u>**Option:**</u> `disableTelemetry`<br>
 **Side:** Client<br>
 **Description:** Allows the mod to disable built-in telemetry, similar to how [No Telemetry](https://www.curseforge.com/minecraft/mc-mods/no-telemetry) does.
 
