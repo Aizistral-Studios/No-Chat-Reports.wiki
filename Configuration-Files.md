@@ -12,7 +12,7 @@ Right now No Chat Reports has a single configuration file - `NoChatReports.json`
 
 ### <u>**Option:**</u> `enableDebugLog`<br>
 **Side:** Both<br>
-**Description:** Enables loggin of certain debug information. This is generally useless for non-developers.
+**Description:** Enables logging of certain debug information. This is generally useless for non-developers.
 
 ### <u>**Option:**</u> `convertToGameMessage`<br>
 **Side:** Server<br>
