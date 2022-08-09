@@ -1,6 +1,6 @@
 Right now No Chat Reports has a single configuration file - `NoChatReports.json`, which is located in `config` folder of `.minecraft` directory or server installation directory. In the future it is planned to split configuration into server and client files.
 
-# Configuration Options
+# Available Options
 
 ### <u>**Option:**</u> `demandOnClient`<br>
 **Side:** Server<br>
