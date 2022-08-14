@@ -25,7 +25,7 @@ Right now No Chat Reports has a single configuration file - `NoChatReports.json`
 ![image](https://user-images.githubusercontent.com/47505981/183674427-c399846e-09ac-4c22-8734-c52c04192cc9.png)
 
 Currently, there are 3 safety levels:
-1. ✅ **Secure.** The mod has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
+1. ✅ **Secure.** The server has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
 2. ℹ️ **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
 1. ⚠️ **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
 
