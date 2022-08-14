@@ -70,6 +70,10 @@ Currently, there are 3 safety levels:
 **Side:** Client<br>
 **Description:** Contains servers for which "Unsafe Server" warning screen should never display. Servers are added to this list automatically when you check "Do not show again for this server" box in that screen. Format is that of a common JSON array, each entry is a string that is formatted as `<server-ip>:<port>`.
 
+### <u>**Option:**</u> `whitelistAllServers`<br>
+**Side:** Client<br>
+**Description:** Makes the mod behave as if all servers were added to `whitelistedServers` list.
+
 # Removed Options
 
 ### <u>**Option:**</u> `versionEasterEgg`<br>
