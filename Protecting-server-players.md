@@ -1,0 +1,36 @@
+This page describes the actions server owners can take to protect their users from chat reports.
+
+### All servers
+
+Set `enforce-secure-profile` to `false` in _server.properties_.
+
+  - This doesn't disable chat reporting by itself, but allows users to join without signing their messages, for example when this same mod is installed in client.
+  - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
+    - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
+
+### Velocity
+
+Set `force-key-authentication` to `false` in _velocity.toml_
+
+  - TThis doesn't disable chat reporting by itself, but allows users to join without signing their messages, for example when this same mod is installed in client.
+  - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
+    - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
+
+### Paper/Spigot/Purpur
+
+Install _one_ of the following plugins:
+
+  - [FreedomChat](https://modrinth.com/mod/freedomchat) - compatible with most chat plugins/vanilla chat, no config required
+  - [No Chat Reports](https://www.spigotmc.org/resources/no-chat-reports-spigot-1-19.102931/) - claims to be compatible with vanilla chat; not by the developer of this mod
+
+Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat.
+
+### Fabric/Quilt/Forge
+
+Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) mod.
+
+By default it expects the clients to have the same mod installed to join your server. 
+
+If you want to allow vanilla clients to join, set `demandOnClient` to `false`. If you do that, it is also recommended to set `convertToGameMessage` to `true` to avoid ![red markings](https://i.ibb.co/ftRMqHL/exclamation.png) icons on the right of the messages.
+
+Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat.
