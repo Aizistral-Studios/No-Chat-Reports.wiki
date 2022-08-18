@@ -23,7 +23,7 @@ Install _one_ of the following plugins:
   - [FreedomChat](https://modrinth.com/mod/freedomchat) - compatible with most chat plugins/vanilla chat, no config required
   - [No Chat Reports](https://www.spigotmc.org/resources/no-chat-reports-spigot-1-19.102931/) - claims to be compatible with vanilla chat; not by the developer of this mod
 
-Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat.
+Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
 
 ### Fabric/Quilt/Forge
 
@@ -33,4 +33,4 @@ By default it expects the clients to have the same mod installed to join your se
 
 If you want to allow vanilla clients to join, set `demandOnClient` to `false`. If you do that, it is also recommended to set `convertToGameMessage` to `true` to avoid ![red markings](https://i.ibb.co/ftRMqHL/exclamation.png) icons on the right of the messages.
 
-Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat.
+Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
