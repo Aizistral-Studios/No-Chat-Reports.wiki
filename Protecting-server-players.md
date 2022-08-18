@@ -10,7 +10,7 @@ Set `enforce-secure-profile` to `false` in _server.properties_.
 
 ### Velocity
 
-Set `force-key-authentication` to `false` in _velocity.toml_
+Set `force-key-authentication` to `false` in _velocity.toml_.
 
   - This doesn't disable chat reporting by itself, but allows users to join without signing their messages, for example when this same mod is installed in client.
   - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
