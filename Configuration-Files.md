@@ -6,6 +6,10 @@ Right now No Chat Reports has a single configuration file - `NoChatReports.json`
 **Side:** Server<br>
 **Description:** Makes the server require all joining clients to have No Chat Reports installed.
 
+### <u>**Option:**</u> `demandOnClientMessage`<br>
+**Side:** Server<br>
+**Description:** Disconnect message that the server sends when `demandOnClient` is enabled and someone tries to join without No Chat Reports installed.
+
 ### <u>**Option:**</u> `demandOnServer`<br>
 **Side:** Client<br>
 **Description:** Prevents the client from joining servers that don't have No Chat Reports installed.
