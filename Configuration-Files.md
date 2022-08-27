@@ -87,6 +87,10 @@ Currently, there are 3 safety levels:
 **Side:** Client<br>
 **Description:** Defines Y-axis offset for rendering of "Safe Server" icon.
 
+### <u>**Option:**</u> `addQueryData`<br>
+**Side:** Server<br>
+**Description:** Allows the server to send additional data to client during when handling pings. This is used for displaying "Safe Server" icon, as well as some other technical purposes.
+
 
 # Removed Options
 
