@@ -74,6 +74,20 @@ Currently, there are 3 safety levels:
 **Side:** Client<br>
 **Description:** Makes the mod behave as if all servers were added to `whitelistedServers` list.
 
+### <u>**Option:**</u> `verifiedIconEnabled`<br>
+**Side:** Client<br>
+**Description:** Allows the mod to display special icon in multiplayer menu for servers that have No Chat Reports or some other anti-chat-reporting measures installed:
+![image](https://user-images.githubusercontent.com/47505981/187044350-de89ebcf-c391-4941-aadd-899279694520.png)
+
+### <u>**Option:**</u> `verifiedIconOffsetX`<br>
+**Side:** Client<br>
+**Description:** Defines X-axis offset for rendering of "Safe Server" icon.
+
+### <u>**Option:**</u> `verifiedIconOffsetY`<br>
+**Side:** Client<br>
+**Description:** Defines Y-axis offset for rendering of "Safe Server" icon.
+
+
 # Removed Options
 
 ### <u>**Option:**</u> `versionEasterEgg`<br>
