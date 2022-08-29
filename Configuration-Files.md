@@ -1,4 +1,4 @@
-Right now No Chat Reports has a single configuration file - `NoChatReports.json`, which is located in `config` folder of `.minecraft` directory or server installation directory. In the future it is planned to split configuration into server and client files.
+No Chat Reports has two configuration files - `NCR-Client.json` and `NCR-Common.json`, both of which are located in `NoChatReports` folder inside `config` folder in `.minecraft` directory or server installation directory. `NCR-Client.json` contains options that are effective on client side, and thus it will not be generated on dedicated servers. `NCR-Common.json` contains options that affect server or both sides. Server options are present on client too since they are relevant when hosting LAN servers.
 
 # Available Options
 
