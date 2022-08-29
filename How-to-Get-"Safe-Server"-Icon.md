@@ -1,10 +1,10 @@
-As you may or may not know, installed on client side No Chat Reports provides a variety of visual indications that inform the player how "safe" any given server is, in terms of how much it does to protect the players from vanilla's chat reporting system. This includes [server safety status](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files#option-showserversafety) displayed in chat box, as well as ["Safe Server" icon](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files#option-verifiediconenabled) for servers that prevent chat reporting.
+As you may or may not know, installed on client side No Chat Reports provides a variety of visual indications that inform the player how "safe" any given server is, in terms of how much it does to protect the players from vanilla's chat reporting system. This includes [server safety status](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files#option-showserversafety) displayed in chat screen, as well as ["Safe Server" icon](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files#option-verifiediconenabled) for servers that prevent chat reporting.
 
 If you develop your own mod, plugin or other server software that does a noble job of fighting chat reports, you might want servers that use your software to be recognized as safe by No Chat Reports. It is possble to achieve that as of release 1.19.2-v1.11.0.
 
 ## Add query data
 
-To get the "Safe Server" icon for server in multiplayer menu and "Secure" status in chat box, you have to add additional property to data that server sends to client as part of ping response. NCR itself does this through the [mixin into `ServerStatus.Serializer`](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.2-Fabric/src/main/java/com/aizistral/nochatreports/mixins/common/MixinServerStatusSerializer.java#L28-L40) (here and further all names are from official Mojang mappings):
+To get the "Safe Server" icon for server in multiplayer menu and "Secure" status in chat screen, you have to add additional property to data that server sends to client as part of ping response. NCR itself does this through the [mixin into `ServerStatus.Serializer`](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.2-Fabric/src/main/java/com/aizistral/nochatreports/mixins/common/MixinServerStatusSerializer.java#L28-L40) (here and further all names are from official Mojang mappings):
 
 ```java
 @Mixin(ServerStatus.Serializer.class)
