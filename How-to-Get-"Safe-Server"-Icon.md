@@ -21,7 +21,7 @@ public class MixinServerStatusSerializer {
 }
 ```
 
-You would need to inject the same boolean property with value set `true`. Whether or not you can do it through the use of [Mixin](https://github.com/SpongePowered/Mixin) will depend on what kind of software you're making. I am no plugin developer myself, so beyond Mixin I cannot recommend a specific approach.
+You would need to inject the same boolean property with value set `true`. Whether or not you can do it through the use of [Mixin](https://github.com/SpongePowered/Mixin) depends on what kind of software you're making. I am no plugin developer myself, so beyond Mixin I cannot recommend a specific approach.
 
 ## Suppress `enforce-secure-profile`
 
