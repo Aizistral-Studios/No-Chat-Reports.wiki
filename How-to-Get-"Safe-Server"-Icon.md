@@ -25,7 +25,7 @@ You would need to inject the same boolean property with value set `true`. Whethe
 
 ## Suppress `enforce-secure-profile`
 
-As of 1.19, Mojang have added special property to `server.properties` that forces clients to send only signed messages to the server. In 1.19.1 this property is set to `true` by default, leading to many unaware server owners leaving it the way it is, even if they go that extra step to install special software to prevent chat reports. As a developers of such software it then falls upon us to make sure that option will not be getting in the way of functionality we provide.
+As of 1.19, Mojang have added special property to `server.properties` that forces clients to send only signed messages to the server. In 1.19.1 this property is set to `true` by default, leading to many unaware server owners leaving it the way it is, even if they go that extra step to install special software to prevent chat reports. As developers of such software it then falls upon us to make sure that option will not be getting in the way of functionality we provide.
 
 No Chat Reports ensures that option will always be false through the [mixin into `DedicatedServer`](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.2-Fabric/src/main/java/com/aizistral/nochatreports/mixins/server/MixinDedicatedServer.java):
 
