@@ -34,3 +34,11 @@ By default it expects the clients to have the same mod installed to join your se
 If you want to allow vanilla clients to join, set `demandOnClient` to `false`. If you do that, it is also recommended to set `convertToGameMessage` to `true` to avoid ![red markings](https://i.ibb.co/ftRMqHL/exclamation.png) icons on the right of the messages.
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
+
+### Minecraft Realms
+
+Impossible to circumvent seamlessly, consider getting a real host.
+
+[There is a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chat normally are reportable.
+
+Users who have No Chat Reports on the client will get a ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) icon near chat input box.
