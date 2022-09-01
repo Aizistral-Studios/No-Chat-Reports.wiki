@@ -39,6 +39,6 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 Impossible to circumvent seamlessly, consider getting a real host.
 
-[There is a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chat normally are reportable.
+[There is a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are reportable.
 
 Users who have No Chat Reports on the client will get a ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) icon near chat input box.
