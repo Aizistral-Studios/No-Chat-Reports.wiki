@@ -1,0 +1,29 @@
+### The ban
+
+If you get a ban screen similar to this one on game launch:
+
+![](https://assets.change.org/photos/8/xb/fo/BfxBfOEkZwUAsuR-800x450-noPad.jpg?1656303403)
+
+then someone reported your chat messages and you have been banned by Mojang from multiplayer servers and Realms. Depending on your case the ban may be temporary or permanent.
+
+However, if you receive a different message and it only appears when joining a specific server, contact that server's admins instead.
+
+### How it happened
+
+If you used No Chat Reports, then you very likely joined any Realm or a server with ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) icon near chatbox. If you didn't use the mod before the ban, then you could've received it on any server you've joined.
+
+In that server you said something that fell into [any of the report categories](https://help.minecraft.net/hc/en-us/articles/7149823936781-Player-Reporting-in-Minecraft-Java-Edition#article-container). 
+
+Then someone reported you for the reason you see in the ban message and Mojang banned you for the said time period.
+
+### Appealing
+
+If you [meet Mojang's criteria (see "how to submit a case review") for a ban appeal](https://www.minecraft.net/en-us/community-standards#main-content:~:text=HOW%20TO%20SUBMIT%20A%20CASE%20REVIEW), this is how you do it:
+
+1. [Open the Case Review request](https://help.minecraft.net/hc/en-us/requests/new?ticket_form_id=360003469452)
+2. Select "Minecraft: Java" as the game.
+3. Fill the form throughly with all information you have
+4. Submit the form
+5. Wait patiently for Mojang's response
+
+If you own a Realm, you may want to [pause your subscription](https://help.minecraft.net/hc/en-us/articles/4410000696077-Minecraft-Java-Edition-Realms-Billing-Issues-FAQ#h_01FGCST20673JYZ76PB9BN4BNK) as well.
