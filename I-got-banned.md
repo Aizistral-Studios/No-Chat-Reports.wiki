@@ -13,7 +13,7 @@ However, if you receive a different message and it only appears when joining a s
 1. If you used No Chat Reports, then you very likely joined any Realm or a server with ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) icon near chatbox. 
    * If you didn't use the mod before the ban, then you could've received it on any server you've joined.
 2. In that server you said something that fell into [any of the report categories](https://help.minecraft.net/hc/en-us/articles/7149823936781-Player-Reporting-in-Minecraft-Java-Edition#article-container). 
-3. Then someone reported you for the reason you see in the ban message.
+3. Someone reported you for the reason you see in the ban message, or [Mojang monitored your Realms chat and took action proactively](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE).
 4. Mojang banned you for the time period stated in the ban message.
 
 Unfortunately there is no way to know when you got banned, who reported you or what exact messages broke the rules.
