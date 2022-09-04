@@ -1,3 +1,5 @@
+**This article is for mod and plugin developers. If you are looking for [existing methods server admins can use, click here](Protecting-Server-Players).**
+
 As you may or may not know, installed on client side No Chat Reports provides a variety of visual indications that inform the player how "safe" any given server is, in terms of how much it does to protect the players from vanilla's chat reporting system. This includes [server safety status](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files#option-showserversafety) displayed in chat screen, as well as ["Safe Server" icon](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Configuration-Files#option-verifiediconenabled) for servers that prevent chat reporting.
 
 If you develop your own mod, plugin or other server software that does a noble job of fighting chat reports, you might want servers that use your software to be recognized as safe by No Chat Reports. It is possible to achieve that as of release 1.19.2-v1.11.0.
