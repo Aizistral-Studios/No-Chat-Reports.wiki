@@ -99,6 +99,15 @@ Currently, there are 3 safety levels:
 **Side:** Server<br>
 **Description:** Allows the server to send additional data to client when handling pings. This is used for displaying "Safe Server" icon, as well as some other technical purposes.
 
+### <u>**Option:**</u> `showNCRButton`<br>
+**Side:** Client<br>
+**Description:** Adds a button that toggles most of the mod's client-sided functionality to multiplayer menu:
+![image](https://user-images.githubusercontent.com/47505981/190242389-ad0741d8-e5f7-48ea-aec2-85c9a0f6ef71.png)
+
+### <u>**Option:**</u> `enableMod`<br>
+**Side:** Client<br>
+**Description:** Responsible for enabling most of the mod's client-sided functionality; see `showNCRButton`.
+
 
 # Removed Options
 
