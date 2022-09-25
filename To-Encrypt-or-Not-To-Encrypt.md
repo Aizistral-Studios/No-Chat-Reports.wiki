@@ -63,6 +63,6 @@ Most of this is a reflection of what we have already touched with GUIs in game (
 
 Each entry in the list should contain command name, such as `msg`, and an integer value that tells the mod how many command arguments should be excluded from encryption, such as `1`; those two are separated by a colon. That argument number is exactly why `msg` command doesn't end up having player name encrypted along with the message itself.
 
-You can add whatever commands you like here, vanilla or otherwise. For example, if you wanted to add `/say` command here, you would add `say:0` to the list. Commands you add don't necessarily have to exist on all servers you log into.
+You can add whatever commands you like here, vanilla or otherwise. For example, if you wanted to add `/say` command, you would add `say:0` to the list. Commands you add don't necessarily have to exist on all servers you log into.
 
 ## Communicating the keys
