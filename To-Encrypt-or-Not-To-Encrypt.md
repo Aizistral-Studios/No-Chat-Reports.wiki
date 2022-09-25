@@ -74,3 +74,23 @@ All of this equally applies to passphrases.
 
 ### Why not use default encryption key?
 Because it really isn't a secret to anyone. Of course, it all depends on your threat model. Do you expect that attacker will simply lack the knowledge, skill or motivation to decrypt your messages, or will they be all out to break through your defenses with wide variety of means available to them? In the former case it indeed doesn't really matter how secret your key is.
+
+## When to encrypt
+Encryption can be desirable in wide variety of cases. Let's list some of them:
+
+### Chat reporting
+One great consequence of using encryption is that it effectively makes your messages unreportable, even if server you play on forces you to sign your chat messages. The trick is that messages are encrypted before signature is generated, so you are not signing plain text. Server will let your message through as any other properly signed message. However, when someone tries to report it - what will end up in the report will be unreadable encrypted message, not the plain text that went into producing it.
+
+Even if someone who has secret key and can decrypt the message tries to report it - same thing will happen. They could try to modify their client to decrypt the messages before they are submitted into the report, but since message signatures were generated against encrypted messages - decrypting them will render signatures invalid in the context of report, meaning the report will not even be accepted by Mojang.
+
+### Realms
+Probably the biggest use-case for encryption as of yet. It was directly confirmed by Mojang that all Realms chats are automatically monitored to identify "online harms", which can be escalated for human review (see [Our Commitment to Player Safety - Proactive Moderation](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE)). In that regard the system is fully identical to chat reporting, except it does not require anyone to manually submit a report and there is no way to disable it, even with mods. If you are found to violate Minecraft's community guidelines - you will be banned, temporarily or permanently, from all multiplayer services and not just Realms. Whether the realm is private and all participants are fine with language used is not considered relevant, as evidenced by [one of ban cases](https://www.reddit.com/r/Minecraft/comments/xfh3ee/suspended_from_playing_minecraft_for_swearing_in/).
+
+In that light Realms chat is inherently non-private and insecure. Encryption can be an effective tool in alleviating the risk of using it, as efficiency of automated monitoring will be heavily reduced, and no human reviewer will be able to decode the contents of your chat messages if they ever see them.
+
+### Private messages
+Even if chat reports are disabled where you play, you might still not want server admins to see the contents of your private messages. As discussed above, you can set up encryption such that it only affects private messages sent via particular commands, without touching public chat.
+
+<hr>
+
+It might seem like a good idea to enable encryption wherever possible, but it really isn't. People in charge of moderating chat on third-party servers can simply mute or ban you if you send encrypted messages in public chat, be it for spam or specifically for trying to use encryption in case server owner wants to enforce chat reports. To assess the risk of such occurence is upon you, as it will differ from case to case.
