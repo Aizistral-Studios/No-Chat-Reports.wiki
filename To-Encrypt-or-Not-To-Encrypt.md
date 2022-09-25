@@ -66,9 +66,11 @@ Each entry in the list should contain command name, such as `msg`, and an intege
 You can add whatever commands you like here, vanilla or otherwise. For example, if you wanted to add `/say` command, you would add `say:0` to the list. Commands you add don't necessarily have to exist on all servers you log into.
 
 ## Communicating the keys
-Besides compelling your friends to actually install No Chat Reports and enable encryption, final step in getting them on board of privacy boat is to tell them your newly generated encryption key (or passphrase), such that they can insert it themselves into approapriate field of encryption settings and be able to exchange encrypted messages with you.
+Besides compelling your friends to actually install No Chat Reports and enable encryption, final step in getting them on board of privacy boat is to tell them your newly generated encryption key, such that they can insert it themselves into approapriate field of encryption settings and be able to exchange encrypted messages with you.
 
 To not screw this step up - it is highly advised that you only communicate encryption keys via secure channels, of which Minecraft chat where you actually plan to encrypt things is not one. Basically use anything that you trust will not lead to someone eavesdropping on the chat finding out what the encryption key is and thus being able to easily decrypt the messages themselves, be it Discord, Telegram, Signal, or whatever people use these days. Your channel of choice need not to be super private, only sufficiently isolated from adversaries.
+
+All of this equally applies to passphrases.
 
 ### Why not use default encryption key?
 Because it really isn't a secret to anyone. Of course, it all depends on your threat model. Do you expect that attacker will simply lack the knowledge, skill or motivation to decrypt your messages, or will they be all out to break through your defenses with wide variety of means available to them? In the former case it indeed doesn't really matter how secret your key is.
