@@ -43,3 +43,26 @@ This is also exactly how the message will appear in server console:
 ```
 
 ### Encryption with commands
+Obviously, it would be no fun if only public messages could be encrypted. What if instead you want to secure your private correspondence with someone on the server? Be unafraid, for that is easily achievable.
+
+Let's try to use vanilla's `/msg` command with encryption enabled:
+
+![image](https://user-images.githubusercontent.com/47505981/192141212-52aefaae-1755-4662-9931-e9050baa25da.png)
+
+In this case we message ourselves, but it will not work much differently with messaging someone else. As soon as command is sent we observe this:
+
+![image](https://user-images.githubusercontent.com/47505981/192141253-0ed30741-8160-460f-813a-570cc92b7290.png)
+
+It worked! But what if you wanted to use some custom command from a plugin? How did the mod decide to encrypt this command, and only "Super secret message" part of it, not touching "Player10"?
+
+As was briefly mentioned above, command encryption is controlled by config. Let's navigate to `.minecraft/config/NoChatReports/` and open `NCR-Encryption.json` with normal average text editor:
+
+![image](https://user-images.githubusercontent.com/47505981/192141435-1e1d9f11-fec0-4e06-b5bd-3d9afc7ff561.png)
+
+Most of this is a reflection of what we have already touched with GUIs in game (and yes, you can do configuration here if you prefer). We are interested in `encryptableCommands` list, which declares all commands contents of which No Chat Reports is supposed to encrypt when encryption is enabled.
+
+Each entry in the list should contain command name, such as `msg`, and an integer value that tells the mod how many command arguments should be excluded from encryption, such as `1`; those two are separated by a colon. That argument number is exactly why `msg` command doesn't end up having player name encrypted along with the message itself.
+
+You can add whatever commands you like here, vanilla or otherwise. For example, if you wanted to add `/say` command here, you would add `say:0` to the list. Commands you add don't necessarily have to exist on all servers you log into.
+
+## Communicating the keys
