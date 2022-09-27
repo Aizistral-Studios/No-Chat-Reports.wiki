@@ -2,7 +2,7 @@ No Chat Reports has four configuration files - `NCR-Client.json`, `NCR-ServerWhi
 
 * `NCR-Client.json` contains options that are effective on client side, and thus it will not be generated on dedicated servers;
 * `NCR-ServerWhitelist.json` stores whitelist of unsafe servers that player agreed to not receive warnings for when joining them. This is also effective only on client;
-* `NCR-Encryption.json` stores encryption settings, most of which can be tweaked with the help of in-game GUI. Most of encryption-related functionality is explained in a dedicated article, and thus those options will not be touched upon here: [To Encrypt or Not to Encrypt](To-Encrypt-or-Not-to-Encrypt).
+* `NCR-Encryption.json` stores encryption settings, most of which can be tweaked with the help of in-game GUI. All encryption-related functionality is explained in a dedicated article, and thus those options will not be touched upon here: [To Encrypt or Not to Encrypt](To-Encrypt-or-Not-to-Encrypt).
 * `NCR-Common.json` contains options that affect server or both sides. Server options are present on client too since they are relevant when hosting LAN servers.
 
 # Available Options
