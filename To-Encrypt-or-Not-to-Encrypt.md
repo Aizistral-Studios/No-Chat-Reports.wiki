@@ -65,7 +65,7 @@ Each entry in the list should contain command name, such as `msg`, and an intege
 
 You can add whatever commands you like here, vanilla or otherwise. For example, if you wanted to add `/say` command, you would add `say:0` to the list. Commands you add don't necessarily have to exist on all servers you log into.
 
-## Other config options
+### Other config options
 Beyond commands, there currently exists only one other config option that cannot be adjusted from GUIs - `showEncryptionButton`. Setting this to false will simply prevent encryption button from being displayed in the chat screen. Be aware that encryption itself will not be automatically disabled along with the button, it can still be adjusted and toggled using other options in the config file.
 
 ## Communicating the keys
