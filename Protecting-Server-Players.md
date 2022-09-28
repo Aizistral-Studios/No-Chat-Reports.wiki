@@ -54,8 +54,10 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Minecraft Realms
 
-Impossible to circumvent seamlessly, consider getting a real host or [encrypting your chat with NCR](To-Encrypt-or-Not-To-Encrypt#realms). [Mojang monitors all chats in Realms!](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE)
+[Mojang monitors all chats in Realms!](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE)
 
-[There is a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are monitored and reportable.
+The most seamless option to circumvent that is to [encrypt your chat with No Chat Reports](To-Encrypt-or-Not-To-Encrypt#realms).
+
+[There is also a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are monitored and reportable.
 
 Users who have No Chat Reports on the client will get a ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) icon near chat input box.
