@@ -1,12 +1,20 @@
 This page describes the actions server owners can take to protect their users from chat reports.
 
-### All servers
+### All 1.18- backend servers
+
+No changes necessary, chat reporting doesn't exist (even if using protocol translators like ViaVersion).
+
+Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
+
+### All 1.19+ backend servers
 
 Set `enforce-secure-profile` to `false` in _server.properties_.
 
   - This doesn't disable chat reporting by itself, but allows users to join without signing their messages, for example when this same mod is installed in client.
   - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
     - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
+
+If no other plugins are applied, users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
 
 ### Velocity
 
@@ -16,12 +24,21 @@ Set `force-key-authentication` to `false` in _velocity.toml_.
   - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
     - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
 
+If no other plugins are applied, users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
+
+### BungeeCord/Waterfall
+
+Set `enforce_secure_profile` to `false` in _config.yml_.
+
+  - This doesn't disable chat reporting by itself, but allows users to join without signing their messages, for example when this same mod is installed in client.
+  - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
+    - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
+
+If no other plugins are applied, users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
+
 ### Paper/Spigot/Purpur
 
-Install _one_ of the following plugins:
-
-  - [FreedomChat](https://modrinth.com/mod/freedomchat) - compatible with most chat plugins/vanilla chat, no config required
-  - [No Chat Reports](https://www.spigotmc.org/resources/no-chat-reports-spigot-1-19.102931/) - claims to be compatible with vanilla chat; not by the developer of this mod
+Install [FreedomChat](https://modrinth.com/mod/freedomchat) - compatible with most chat plugins/vanilla chat, no config required.
 
 Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
 
