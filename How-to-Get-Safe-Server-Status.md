@@ -46,4 +46,4 @@ public class MixinDedicatedServer {
 Once again, you're looking to achieve something similar, through whatever means available to you. Without this option set to `false` all clients joining the server will have to send signed messages. Even if the server removes the signatures on its side before relaying chat messages - the player still has to trust that the server is operated in good faith, all the while this requirement of trust can be easily removed. No Chat Reports will always mark servers that demand signed messages as "Unsafe".
 
 ## Reference implementations
-Beyond NCR itself there is an implementation for BungeeCord by, although it would not be compatible if implemented by multiple plugins: https://github.com/Aizistral-Studios/No-Chat-Reports/discussions/206
+Beyond NCR itself there is an implementation for BungeeCord, although it would not be compatible if implemented by multiple plugins: https://github.com/Aizistral-Studios/No-Chat-Reports/discussions/206
