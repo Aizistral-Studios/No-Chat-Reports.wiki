@@ -109,6 +109,13 @@ Currently, there are 3 safety levels:
 **Side:** Client<br>
 **Description:** Responsible for enabling most of the mod's client-sided functionality; see `showNCRButton`.
 
+### <u>**Option:**</u> `reconnectAwaitSeconds`<br>
+**Side:** Client<br>
+**Description:** Number of seconds which client should wait before automatic reconnect once server rejects connection without chat signing key, assuming user agreed to enter unsafe server.
+
+### <u>**Option:**</u> `postDisconnectAwaitSeconds`<br>
+**Side:** Client<br>
+**Description:** Similar to `reconnectAwaitSeconds`, but countdown starts as soon as player disconnects from the server normally. If this delay is greater than `reconnectAwaitSeconds` when they try to re-join the server - then it will apply instead.
 
 # Removed Options
 
