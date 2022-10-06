@@ -1,1 +1,1 @@
-&copy; 2022 Aizistral, WTFPL.
+&copy; 2022 Aizistral. All contents of this wiki are availble under [WTFPL](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.2-Fabric/LICENSE) license.
