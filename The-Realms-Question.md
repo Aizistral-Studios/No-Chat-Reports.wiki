@@ -24,6 +24,6 @@ However, the best possible solution is to abandon Realms altogether, in favor of
 
 ### Shameless promotion
 
-...speaking of conventional hosting services, in case you don't know which one to use - I can personally suggest BisectHosting:
+...speaking of conventional hosting services. In case you don't know which one to use - I can personally suggest BisectHosting:
 
 [![image](https://www.bisecthosting.com/partners/custom-banners/b70e8110-a892-43d8-9fc6-0de190f3035a.png)](https://bisecthosting.com/AIZISTRAL)
