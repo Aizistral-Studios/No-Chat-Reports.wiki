@@ -42,6 +42,12 @@ Install [FreedomChat](https://modrinth.com/mod/freedomchat) - compatible with mo
 
 Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
 
+#### Leaves (paper downstream)
+
+Set `settings.misc.no-chat-sign` to `true` in _leaves.yml_
+
+Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
+
 ### Fabric/Quilt/Forge
 
 Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) mod.
