@@ -117,6 +117,14 @@ Currently, there are 3 safety levels:
 **Side:** Client<br>
 **Description:** Similar to `reconnectAwaitSeconds`, but countdown starts as soon as player disconnects from the server normally. If this delay is greater than `reconnectAwaitSeconds` when they try to re-join the server - then it will apply instead.
 
+### <u>**Option:**</u> `signingCheckDelaySeconds`<br>
+**Side:** Client<br>
+**Description:** Delay for checking whether whitelisted servers still enforce chat signing, in seconds. Setting this to 0 will cause check to be performed on every login attempt.
+
+### <u>**Option:**</u> `serverSigningChecks`<br>
+**Side:** Client<br>
+**Description:** Map of whitelisted servers to last signing enforcement check times, in epoch seconds. This typically does not have to be edited manually.
+
 # Removed Options
 
 ### <u>**Option:**</u> `versionEasterEgg`<br>
