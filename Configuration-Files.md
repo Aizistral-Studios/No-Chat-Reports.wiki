@@ -119,7 +119,7 @@ Currently, there are 3 safety levels:
 
 ### <u>**Option:**</u> `signingCheckDelaySeconds`<br>
 **Side:** Client<br>
-**Description:** Delay for checking whether whitelisted servers still enforce chat signing, in seconds. Setting this to 0 will cause check to be performed on every login attempt.
+**Description:** Delay for checking whether whitelisted servers still enforce chat signing, in seconds. Setting this to 0 will cause check to be performed on every login attempt, similar to non-whitelisted servers.
 
 ### <u>**Option:**</u> `serverSigningChecks`<br>
 **Side:** Client<br>
