@@ -64,6 +64,6 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 - The most seamless option to circumvent that is to [encrypt your chat with No Chat Reports](To-Encrypt-or-Not-To-Encrypt#realms).
 - [There is also a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are monitored and reportable.
-- [Consider getting a real host](https://bisecthosting.com/AIZISTRAL) to avoid surveillance altogether (affiliate link - 25% off first month).
+- [Consider getting a real host](https://bisecthosting.com/AIZISTRAL) to avoid surveillance altogether (use promocode AIZISTRAL for 25% off first month).
 
 Users who have No Chat Reports on the client will get a ![red ⚠️ with two exclamation marks](https://i.ibb.co/WcVggrL/chat-status-icons-extended.png) icon near chat input box.
