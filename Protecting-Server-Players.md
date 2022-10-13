@@ -62,8 +62,8 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 [Mojang monitors all chats in Realms](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE) and if you are found to violate [Minecraft's Community Standards](https://www.minecraft.net/en-us/community-standards) - even with consensus between chat participants - you _will_ be banned, temporarily or permanently, from all multiplayer services.
 
-The most seamless option to circumvent that is to [encrypt your chat with No Chat Reports](To-Encrypt-or-Not-To-Encrypt#realms).
-
-[There is also a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are monitored and reportable.
+- The most seamless option to circumvent that is to [encrypt your chat with No Chat Reports](To-Encrypt-or-Not-To-Encrypt#realms).
+- [There is also a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are monitored and reportable.
+- [Consider getting a real host](https://bisecthosting.com/AIZISTRAL) to avoid surveillance altogether (affiliate link - 25% off first month).
 
 Users who have No Chat Reports on the client will get a ![red ⚠️ with two exclamation marks](https://i.ibb.co/WcVggrL/chat-status-icons-extended.png) icon near chat input box.
