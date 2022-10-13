@@ -36,7 +36,8 @@ No Chat Reports has four configuration files - `NCR-Client.json`, `NCR-ServerWhi
 Currently, there are 3 safety levels:
 1. ![green ✅](https://i.ibb.co/LPXNKRM/green.png) **Secure.** The server has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
 2. ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
-1. ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
+3. ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
+4. ![red ⚠️ with two exclamation marks](https://i.ibb.co/WcVggrL/chat-status-icons-extended.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
 
 ### <u>**Option:**</u> `hideRedChatIndicators`<br>
 **Side:** Client<br>
