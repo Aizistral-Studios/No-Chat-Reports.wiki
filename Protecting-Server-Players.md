@@ -36,7 +36,7 @@ Set `enforce_secure_profile` to `false` in _config.yml_.
 
 If no other plugins are applied, users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
 
-### Spigot/Paper/Purpur
+### Paper/Pufferfish/Purpur
 
 Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat`, `claim-secure-chat-enforced` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder.
 
