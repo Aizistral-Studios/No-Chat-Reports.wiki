@@ -36,11 +36,13 @@ Set `enforce_secure_profile` to `false` in _config.yml_.
 
 If no other plugins are applied, users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
 
-### Paper/Pufferfish/Purpur
+### Paper/Purpur/Pufferfish/Spigot
 
 Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat`, `claim-secure-chat-enforced` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder.
 
-If the config is set, users will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
+If the config is set set; users will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box,
+
+*(Spigot itself will however not be able to support the `send-prevents-chat-reports-to-client` feature itself as a whole)*
 
 #### Leaves (paper downstream)
 
@@ -48,7 +50,7 @@ Set `settings.misc.no-chat-sign` to `true` in _leaves.yml_
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
 
-### Forge/Fabric/Quilt
+### Fabric/Quilt/Forge
 
 Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) mod.
 
