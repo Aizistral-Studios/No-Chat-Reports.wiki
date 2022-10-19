@@ -38,9 +38,9 @@ If no other plugins are applied, users who have No Chat Reports on the client wi
 
 ### Spigot/Paper/Purpur
 
-Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat`, `claim-secure-chat-enforced` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder. - compatible with most chat plugins/vanilla chat.
+Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat`, `claim-secure-chat-enforced` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder.
 
-Users who have No Chat Reports on the client whilst FreedomChat plugin is present with required config will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
+If the config is set, users will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
 
 #### Leaves (paper downstream)
 
