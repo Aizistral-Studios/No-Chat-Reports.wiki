@@ -39,19 +39,19 @@ Currently, there are 4 safety levels:
 3. ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
 4. ![red ⚠️ with two exclamation marks](https://i.ibb.co/WcVggrL/chat-status-icons-extended.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
 
-### <u>**Option:**</u> `hideRedChatIndicators`<br>
+### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
 **Side:** Client<br>
 **Description:** Prevents the client from displaying "Not Secure" indicators, in the form of red bar to the left and `(!)` icon to the right of chat message:
 
 ![image](https://user-images.githubusercontent.com/47505981/183674959-f0d6ec40-a60d-4828-a4dc-24018b41a323.png)
 
-### <u>**Option:**</u> `hideYellowChatIndicators`<br>
+### <u>**Option:**</u> `hideModifiedMessageIndicators`<br>
 **Side:** Client<br>
 **Description:** Prevents the client from displaying "Modified" indicators, in the form of yellow bar to the left and `(?)` icon to the right of chat message:
 
 ![image](https://user-images.githubusercontent.com/47505981/183676903-9ec1b2e6-bc95-4998-a898-eae90e9cb370.png)
 
-### <u>**Option:**</u> `hideGrayChatIndicators`<br>
+### <u>**Option:**</u> `hideSystemMessageIndicators`<br>
 **Side:** Client<br>
 **Description:** Prevents the client from displaying special indicators for system messages, in the form of gray bar to the left:
 
