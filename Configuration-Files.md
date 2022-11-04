@@ -110,6 +110,20 @@ Currently, there are 4 safety levels:
 **Side:** Client<br>
 **Description:** Responsible for enabling most of the mod's client-sided functionality; see `showNCRButton`.
 
+### <u>**Option:**</u> `hideSigningRequestMessage`<br>
+**Side:** Client<br>
+**Description:** Hides message that shows up when server reject unsigned chat message, in cases where No Chat Reports sucessfully intercepts it to show "Chat Signing Requested" screen.
+
+# Removed Options
+
+### <u>**Option:**</u> `versionEasterEgg`<br>
+**Side:** Client<br>
+**Description:** In 1.19.1 builds of the mod, was responsible for replacement of "1.19.1" with "1.19.84" in title screen and window title.
+
+### <u>**Option:**</u> `suppressVanillaSecurityNotices`<br>
+**Side:** Client<br>
+**Description:** Formerly combined `hideRedChatIndicators`, `hideYellowChatIndicators`, `hideGrayChatIndicators` and `hideWarningToast` as a single option.
+
 ### <u>**Option:**</u> `reconnectAwaitSeconds`<br>
 **Side:** Client<br>
 **Description:** Number of seconds which client should wait before automatic reconnect once server rejects connection without chat signing key, assuming user agreed to enter unsafe server.
@@ -125,13 +139,3 @@ Currently, there are 4 safety levels:
 ### <u>**Option:**</u> `serverSigningChecks`<br>
 **Side:** Client<br>
 **Description:** Map of whitelisted servers to last signing enforcement check times, in epoch seconds. This typically does not have to be edited manually.
-
-# Removed Options
-
-### <u>**Option:**</u> `versionEasterEgg`<br>
-**Side:** Client<br>
-**Description:** In 1.19.1 builds of the mod, was responsible for replacement of "1.19.1" with "1.19.84" in title screen and window title.
-
-### <u>**Option:**</u> `suppressVanillaSecurityNotices`<br>
-**Side:** Client<br>
-**Description:** Formerly combined `hideRedChatIndicators`, `hideYellowChatIndicators`, `hideGrayChatIndicators` and `hideWarningToast` as a single option.
