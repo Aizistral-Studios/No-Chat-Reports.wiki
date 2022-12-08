@@ -4,7 +4,7 @@ This page describes the actions server owners can take to protect their users fr
 
 No changes necessary, chat reporting doesn't exist (even if using protocol translators like ViaVersion).
 
-Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) icon near chat input box.
+Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box.
 
 ### All 1.19+ backend servers
 
@@ -40,7 +40,7 @@ If no other plugins are applied, users who have No Chat Reports on the client wi
 
 Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat`, `claim-secure-chat-enforced` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder.
 
-If the config is set set; users will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box,
+If the config is set; users will get a ![green ✅](https://i.ibb.co/LPXNKRM/green.png) icon near chat input box,
 
 *(Spigot itself will however not be able to support the `send-prevents-chat-reports-to-client` feature itself as a whole)*
 
