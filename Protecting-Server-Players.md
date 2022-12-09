@@ -58,7 +58,9 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Offline mode servers
 
-Offline mode (`online-mode=false`) prevents vanilla clients from signing messages, hence all users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
+Offline mode (`online-mode=false`) prevents vanilla clients from signing (and therefore reporting) messages. 
+
+Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
 ### Minecraft Realms
 
