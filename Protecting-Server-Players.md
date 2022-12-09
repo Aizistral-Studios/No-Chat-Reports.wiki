@@ -14,7 +14,7 @@ Set `enforce-secure-profile` to `false` in _server.properties_.
   - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
     - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
 
-Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box after sending the first chat message.
+Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### Velocity
 
@@ -24,7 +24,7 @@ Set `force-key-authentication` to `false` in _velocity.toml_.
   - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
     - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
 
-If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box after sending the first chat message.
+If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### BungeeCord/Waterfall
 
@@ -34,7 +34,7 @@ Set `enforce_secure_profile` to `false` in _config.yml_.
   - If no other measures are taken alongside this, _vanilla clients_ will see a warning toast in the top right corner and they will still sign the messages.
     - That means anyone can report them, but they cannot report users who use No Chat Reports. To avoid those problems, use one of the plugins/mods below.
 
-If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box after sending the first chat message.
+If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### Paper/Purpur/Pufferfish/Spigot
 
