@@ -33,11 +33,13 @@ No Chat Reports has four configuration files - `NCR-Client.json`, `NCR-ServerWhi
 
 ![image](https://user-images.githubusercontent.com/47505981/183674427-c399846e-09ac-4c22-8734-c52c04192cc9.png)
 
-Currently, there are 4 safety levels:
-1. ![green ✅](https://i.ibb.co/LPXNKRM/green.png) **Secure.** The server has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
-2. ![yellow ℹ️](https://i.ibb.co/YXQdJRr/yellow.png) **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
-3. ![red ⚠️](https://i.ibb.co/tzd8CvB/red.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
-4. ![red ⚠️ with two exclamation marks](https://i.ibb.co/WcVggrL/chat-status-icons-extended.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
+Currently, there are 6 safety levels:
+1. ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) **Unknown.** The state of chat reporting is not yet known, you must send one message for No Chat Reports to detect it.
+2. ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) **Secure.** The server has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
+3. ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
+4. ![red ⚠️](https://i.ibb.co/zSt7bRL/insecure.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
+5. ![red eye](https://i.ibb.co/dgdzzkW/realms.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
+6. ![exclamation on black-purple](https://i.ibb.co/j6rCZZ5/bugged.png) **Bugged.** The mod has encountered a bug, [please report it](https://github.com/Aizistral-Studios/No-Chat-Reports/issues) and include your logs.
 
 ### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
 **Side:** Client<br>
