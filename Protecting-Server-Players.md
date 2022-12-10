@@ -40,9 +40,9 @@ If no other plugins are applied, users who have No Chat Reports on the client wi
 
 Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat`, `claim-secure-chat-enforced` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder.
 
-If the config is set; users will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
+If the config is set, users will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
-*(Spigot itself will however not be able to support the `send-prevents-chat-reports-to-client` feature itself as a whole)*
+*(In Spigot, users will see ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png).)*
 
 #### Leaves (paper downstream)
 
