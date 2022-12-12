@@ -43,7 +43,7 @@ Currently, there are 6 safety levels:
 
 ### <u>**Option:**</u> `defaultSigningMode`<br>
 **Side:** Client<br>
-**Description:** Determines signing mode that is effective for servers without individual signing mode preference. Currently there are 4 selectable modes:
+**Description:** Determines signing mode that is effective for servers without individual signing mode preference set. Currently there are 4 selectable modes:
 
 - **Always**<br>This mode automatically enables message signing as soon as you enter the server, identically to how vanilla client would;
 - **Never**<br>In this mode messages are never signed, and all server requests to sign them are ignored;
