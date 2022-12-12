@@ -73,6 +73,10 @@ Currently, there are 6 safety levels:
 **Side:** Client<br>
 **Description:** Allows the mod to disable built-in telemetry, similar to how [No Telemetry](https://www.curseforge.com/minecraft/mc-mods/no-telemetry) does.
 
+### <u>**Option:**</u> `removeTelemetryButton`<br>
+**Side:** Client<br>
+**Description:** If enabled and `disableTelemetry` is set to true - removes telemetry button from vanilla options menu.
+
 ### <u>**Option:**</u> `showReloadButton`<br>
 **Side:** Client<br>
 **Description:** Adds a button for config reloading to Multiplayer menu:
