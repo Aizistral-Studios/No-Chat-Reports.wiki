@@ -1,7 +1,7 @@
-No Chat Reports has four configuration files - `NCR-Client.json`, `NCR-ServerWhitelist.json`, `NCR-Encryption.json` and `NCR-Common.json`, all of which are located in `NoChatReports` folder inside `config` folder in `.minecraft` directory or server installation directory. 
+No Chat Reports has four configuration files - `NCR-Client.json`, `NCR-ServerPreferences.json`, `NCR-Encryption.json` and `NCR-Common.json`, all of which are located in `NoChatReports` folder inside `config` folder in `.minecraft` directory or server installation directory. 
 
 * `NCR-Client.json` contains options that are effective on client side, and thus it will not be generated on dedicated servers;
-* `NCR-ServerWhitelist.json` stores whitelist of unsafe servers that player agreed to not receive warnings for when joining them. This is also effective only on client;
+* `NCR-ServerPreferences.json` stores signing mode preferences for individual servers, which can be configured in-game by clicking on safety status button in chat screen;
 * `NCR-Encryption.json` stores encryption settings, most of which can be tweaked with the help of in-game GUI. All encryption-related functionality is explained in a dedicated article, and thus those options will not be touched upon here: [To Encrypt or Not to Encrypt](To-Encrypt-or-Not-to-Encrypt).
 * `NCR-Common.json` contains options that affect server or both sides. Server options are present on client too since they are relevant when hosting LAN servers.
 
@@ -40,6 +40,15 @@ Currently, there are 6 safety levels:
 4. ![red ⚠️](https://i.ibb.co/zSt7bRL/insecure.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
 5. ![red eye](https://i.ibb.co/dgdzzkW/realms.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
 6. ![exclamation on black-purple](https://i.ibb.co/j6rCZZ5/bugged.png) **Undefined.** Likely indicates that mod has encountered a bug, [please report it](https://github.com/Aizistral-Studios/No-Chat-Reports/issues) and include your logs.
+
+### <u>**Option:**</u> `defaultSigningMode`<br>
+**Side:** Client<br>
+**Description:** Determines signing mode that is effective for servers without individual signing mode preference. Currently there are 4 selectable modes:
+
+- **Always**<br>This mode automatically enables message signing as soon as you enter the server, identically to how vanilla client would;
+- **Never**<br>In this mode messages are never signed, and all server requests to sign them are ignored;
+- **Prompt**<br>In this mode messages are not signed by default, but if server demands signing - you will be shown a pop-up screen where you can enable signing for one session;
+- **On Demand**<br>Similar to prompt mode, but instead of showing pop-up screen signing will just be enabled automatically as soon as server demands it.
 
 ### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
 **Side:** Client<br>
