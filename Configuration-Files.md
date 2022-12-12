@@ -45,9 +45,9 @@ Currently, there are 6 safety levels:
 **Side:** Client<br>
 **Description:** Determines signing mode that is effective for servers without individual signing mode preference set. Currently there are 4 selectable modes:
 
-- **Always**<br>This mode automatically enables message signing as soon as you enter the server, identically to how vanilla client would;
-- **Never**<br>In this mode messages are never signed, and all server requests to sign them are ignored;
-- **Prompt**<br>In this mode messages are not signed by default, but if server demands signing - you will be shown a pop-up screen where you can enable signing for one session;
+- **Always**<br>This mode automatically enables message signing as soon as you enter the server, identically to how vanilla client would.
+- **Never**<br>In this mode messages are never signed, and all server requests to sign them are ignored.
+- **Prompt**<br>In this mode messages are not signed by default, but if server demands signing - you will be shown a pop-up screen where you can enable signing for one session.
 - **On Demand**<br>Similar to prompt mode, but instead of showing pop-up screen signing will just be enabled automatically as soon as server demands it.
 
 ### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
