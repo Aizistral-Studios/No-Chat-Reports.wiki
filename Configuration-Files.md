@@ -39,7 +39,7 @@ Currently, there are 6 safety levels:
 3. ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
 4. ![red ⚠️](https://i.ibb.co/zSt7bRL/insecure.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
 5. ![red eye](https://i.ibb.co/dgdzzkW/realms.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
-6. ![exclamation on black-purple](https://i.ibb.co/j6rCZZ5/bugged.png) **Bugged.** The mod has encountered a bug, [please report it](https://github.com/Aizistral-Studios/No-Chat-Reports/issues) and include your logs.
+6. ![exclamation on black-purple](https://i.ibb.co/j6rCZZ5/bugged.png) **Undefined.** Likely indicates that mod has encountered a bug, [please report it](https://github.com/Aizistral-Studios/No-Chat-Reports/issues) and include your logs.
 
 ### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
 **Side:** Client<br>
