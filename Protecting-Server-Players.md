@@ -58,7 +58,7 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Offline mode servers
 
-Offline mode (`online-mode=false`) prevents vanilla clients from signing (and therefore reporting) messages. However, it also allows anyone to impersonate others by logging in with any username, so it is not recommended.
+Offline mode (`online-mode=false`) prevents vanilla clients from signing (and therefore reporting) messages. However, it also allows anyone to impersonate others by logging in with any username, so it is not recommended. You can install plugins like AuthMe to prevent players from impersonating others.
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
