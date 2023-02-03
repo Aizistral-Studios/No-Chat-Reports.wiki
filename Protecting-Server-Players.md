@@ -48,18 +48,9 @@ Set `settings.misc.no-chat-sign` to `true` in _leaves.yml_
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
-### Spigot
+### Spigot (not recommended)
 
-Try one of these:
-
-* [No Chat Reports - (1.19 - 1.19.X)](https://www.spigotmc.org/resources/no-chat-reports-1-19-1-19-x.102931/)
-* [No Chat Reports](https://www.spigotmc.org/resources/no-chat-reports.102990/)
-* [AntiChatReporting](https://www.spigotmc.org/resources/antichatreporting.104615/)
-* [ACR | AntiChatReport](https://www.spigotmc.org/resources/acr-antichatreport.104505/)
-
-It is currently unknown which of these are constantly maintained and work on 1.19.3+.
-
-Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
+Install [FreedomChat](https://modrinth.com/plugin/freedomchat/version/1.2.1) 1.2.1 plugin onto your 1.19.1/2 server and follow same config steps from the `Paper/Purpur/Pufferfish` context.
 
 ### Fabric/Quilt/Forge
 
