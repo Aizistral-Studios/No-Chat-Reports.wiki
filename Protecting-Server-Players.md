@@ -52,6 +52,8 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 Install [FreedomChat](https://modrinth.com/plugin/freedomchat/version/1.2.1) 1.2.1 plugin onto your 1.19.1/2 server and follow same config steps from the `Paper/Purpur/Pufferfish` context.
 
+Users will get a ![yellow ℹ️].
+
 ### Fabric/Quilt/Forge
 
 Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) mod.
