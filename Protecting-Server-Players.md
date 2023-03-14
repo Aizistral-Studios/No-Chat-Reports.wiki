@@ -50,9 +50,9 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Spigot (not recommended)
 
-Install [FreedomChat](https://modrinth.com/plugin/freedomchat/version/1.2.1) 1.2.1 plugin onto your 1.19.1/2 server and follow same config steps from the `Paper/Purpur/Pufferfish` context.
+Install [Liberated Chat](https://modrinth.com/plugin/liberated-chat) or [AntiPopup](https://modrinth.com/plugin/antipopup).
 
-Users will get a ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png).
+Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### Fabric/Quilt/Forge
 
