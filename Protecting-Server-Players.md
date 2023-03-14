@@ -50,7 +50,7 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Spigot (not recommended)
 
-Install [Liberated Chat](https://modrinth.com/plugin/liberated-chat) or [AntiPopup](https://modrinth.com/plugin/antipopup).
+Install [Liberated Chat](https://modrinth.com/plugin/liberated-chat).
 
 Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
