@@ -4,7 +4,7 @@ This page describes the actions server owners can take to protect their users fr
 
 No changes necessary, chat reporting doesn't exist (even if using protocol translators like ViaVersion).
 
-Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
+Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### All 1.19+ backend servers
 
