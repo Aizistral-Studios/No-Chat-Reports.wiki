@@ -1,4 +1,4 @@
-This page describes the actions server owners can take to protect their users from chat reports. **P.S. Make sure you follow _all_ steps that match your server's configuration, not just one of them.**
+This page describes the actions server owners can take to protect their users from chat reports. **Make sure you follow _all_ steps that match your server's configuration, not just one of them.**
 
 ### All 1.18- backend servers
 
