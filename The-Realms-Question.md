@@ -16,7 +16,7 @@ It's important to understand that our means to combat chat monitoring and report
 
 To add insult to the injury - it is already evident that "Community Guidelines" are enforced with no respect to context of the conversation or consensus between participants. This is the exact kind of enforcement that many feared when chat reporting was announced, and seeing it confirmed further justifies putting as tall of a fence between yourself and Mojang moderation as possible.
 
-## Realms Encryption
+## Final Solution
 
 If you absolutely *must* play on Realms for whatever reason, you can leverage No Chat Report's chat encryption as means of protecting yourself against monitoring and reporting. See [To Encrypt or Not To Encrypt - Realms](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/To-Encrypt-or-Not-to-Encrypt#user-content-realms-section).
 
