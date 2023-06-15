@@ -85,3 +85,9 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 #### If hosted from a vanilla client or without No Chat Reports:
 
 Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
+
+### LAN-like worlds
+
+_Such as [e4mc](https://e4mc.link/), [World Host](https://modrinth.com/mod/world-host), [Essential](https://essential.gg/) etc_
+
+Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
