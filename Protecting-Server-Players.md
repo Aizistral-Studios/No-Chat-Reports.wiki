@@ -58,7 +58,7 @@ Users who have No Chat Reports on the client will get a ![yellow ℹ️](https:/
 
 Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/no-chat-reports) mod.
 
-**Note:** Since 1.20.2, vanilla users will get the "messages not signed" warning, as removing it server-side may go against Mojang's TOS. Users can still hide it for themselves by using NCR on the client.
+**Note:** Since 1.20.2, vanilla users will get the "messages not signed" warning, as removing it server-side may go against [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines#main-content:~:text=You%20don%E2%80%99t%20hide%20or%20alter)). Users can still hide it for themselves by using NCR on the client.
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
