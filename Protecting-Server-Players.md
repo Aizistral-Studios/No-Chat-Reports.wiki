@@ -52,7 +52,7 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 Install [Liberated Chat](https://modrinth.com/plugin/liberated-chat).
 
-Users who have No Chat Reports on the client will get a ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
+Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### Fabric/Quilt/Forge
 
