@@ -38,7 +38,7 @@ If no other plugins are applied, users who have No Chat Reports on the client wi
 
 ### Paper/Purpur/Pufferfish
 
-Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat` and `send-prevents-chat-reports-to-client` are all set to `true` inside the FreedomChat's config folder.
+Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat` and `send-prevents-chat-reports-to-client` are set to `true` inside the FreedomChat's config folder.
 
 If the config is set, users will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
