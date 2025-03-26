@@ -108,7 +108,7 @@ The mods in this list are just for reference and have not been tested.
 - [Purple IRC](https://www.curseforge.com/minecraft/mc-mods/purpleirc) (Forge 1.7.10-1.12.2) - allows using IRC chat in Minecraft (not encrypted)
 - [TwitchTV IRC Mod Reborn](https://www.curseforge.com/minecraft/mc-mods/twitchtv-irc-mod-reborn) (Forge 1.4.6-1.6.2) - allows using Twitch chat in Minecraft (not encrypted)
 - [2b2t IRC Fabric](https://modrinth.com/mod/2b2t-irc-fabric) (Fabric 1.19.4-1.20.4) - allows using IRC chat in the 2b2t server (not encrypted)
-- Chat via Discord using [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) or similar (on servers that have it) - the messages get transmitted to server as system messages which are not reportable
+- Chat via Discord using [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) or similar (on servers that have it) - the messages get transmitted to server as system messages which are not encrypted but also not reportable
 - Any messaging platform's text/voice chat - may or may not be encrypted, but is inherintly separated from Minecraft chat and therefore unreportable
 
 <hr>
