@@ -99,15 +99,26 @@ Even if chat reports are disabled where you play, you might still not want serve
 
 The mods in this list are just for reference and have not been tested.
 
+### Chat encryption
+
 - [Message Encryption](https://modrinth.com/mod/message-encryption) (Fabric/Quilt 1.20+) - implements encryption to private messages via a custom command
 - [SecureChat](https://modrinth.com/mod/securechat) (Fabric 1.20.4+) - implements encryption to chat
 - [ChatEncryption](https://www.curseforge.com/minecraft/mc-mods/chatencryption) (Forge 1.11.2-1.12.2) - implements encryption to chat via a prefix
+
+### Voice chat
+
 - [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) (Fabric/Forge/Paper/others 1.8+) - implements AES-encrypted voice chat; required on client and server
 - [Plasmo Voice](https://modrinth.com/plugin/plasmo-voice) (Fabric/Forge/Paper/others 1.16.4+) - implements encrypted voice chat; required on client and server
+
+### Alternative chat channel
+
 - [Decotion IRC](https://www.curseforge.com/minecraft/mc-mods/devotion-irc) (Forge 1.11-1.12.2) - allows using IRC chat in Minecraft (not encrypted)
 - [Purple IRC](https://www.curseforge.com/minecraft/mc-mods/purpleirc) (Forge 1.7.10-1.12.2) - allows using IRC chat in Minecraft (not encrypted)
 - [TwitchTV IRC Mod Reborn](https://www.curseforge.com/minecraft/mc-mods/twitchtv-irc-mod-reborn) (Forge 1.4.6-1.6.2) - allows using Twitch chat in Minecraft (not encrypted)
 - [2b2t IRC Fabric](https://modrinth.com/mod/2b2t-irc-fabric) (Fabric 1.19.4-1.20.4) - allows using IRC chat in the 2b2t server (not encrypted)
+
+### Others
+
 - Chat via Discord using [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) or similar (on servers that have it) - the messages get transmitted to server as system messages which are not encrypted but also not reportable
 - Any messaging platform's text/voice chat - may or may not be encrypted, but is inherintly separated from Minecraft chat and therefore unreportable
 
