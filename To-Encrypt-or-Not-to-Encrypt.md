@@ -119,8 +119,9 @@ The mods in this list are just for reference and have not been tested.
 
 ### Others
 
-- Chat via Discord using [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) or similar (on servers that have it) - the messages get transmitted to server as system messages which are not encrypted but also not reportable
-- Any messaging platform's text/voice chat - may or may not be encrypted, but is inherintly separated from Minecraft chat and therefore unreportable
+- Minecraft chat via Discord using [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) or similar (on servers that have it) - the messages get transmitted to server as system messages which are not encrypted but also not reportable on Minecraft
+- [Discord](https://discord.com/) voice calls - [encrypted](https://support.discord.com/hc/en-us/articles/25968222946071-End-to-End-Encryption-for-Audio-and-Video) and already popular in Minecraft communities 
+- Any messaging platform's text/voice chat - may or may not be encrypted, but is inherintly separated from Minecraft chat and therefore unreportable there
 
 <hr>
 
