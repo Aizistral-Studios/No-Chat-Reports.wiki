@@ -62,7 +62,7 @@ Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
-## Quilt
+### Quilt
 
 Not compatible since 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423). Consider using another mod platform, such as Fabric.
 
