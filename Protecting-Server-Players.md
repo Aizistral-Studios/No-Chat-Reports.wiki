@@ -22,6 +22,8 @@ You can disable forced encryption with the instructions on "All 1.19+ backend se
 
 No known method exists to protect normal chat server-side. [Consider using alternative chat methods](To-Encrypt-or-Not-to-Encrypt#alternatives).
 
+Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
+
 ### Velocity
 
 Set `force-key-authentication` to `false` in _velocity.toml_.
@@ -73,6 +75,8 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 No Chat Reports is incompatible since Minecraft 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423) and no known alternatives exist.
 
 You can still disable forced signing for clients using "All 1.19+ backend servers" instructions above, but for preventing reporting entirely, consider using another mod loader, such as Fabric.
+
+Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
 ### Offline mode servers (not recommended)
 
