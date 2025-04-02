@@ -1,5 +1,10 @@
 As of release 1.19.2-v1.13.0 No Chat Report offers new client-sided feature - chat encryption. You can encrypt messages you exchange with other people using a secret key, preventing eavesdropping and effectively alleviating the danger of chat reporting.
 
+**As of 1.21.5-v2.12.0, this feature was removed due to issues and lack of maintenance.** Historic information can be viewed by clicking the spoiler tag below.
+
+<details>
+<summary>Information about encryption in mod versions v1.13.0 to v2.11.0</summary>
+
 ## How to use
 Encryption can be configured by right-clicking on the button No Chat Reports adds in the right corner of the chat screen:
 ![image](https://user-images.githubusercontent.com/47505981/192138820-0e0a545f-34ef-4410-89f3-38489e108c1c.png)
@@ -95,6 +100,12 @@ In that light Realms chat is inherently non-private and insecure. Encryption can
 ### Private messages
 Even if chat reports are disabled where you play, you might still not want server admins to see the contents of your private messages. As discussed above, you can set up encryption such that it only affects private messages sent via particular commands, without touching public chat.
 
+<hr>
+
+It might seem like a good idea to enable encryption wherever possible, but it really isn't. People in charge of moderating chat on third-party servers can simply mute or ban you if you send encrypted messages in public chat, be it for spam or specifically for trying to use encryption in case server owner wants to enforce chat reports. To assess the risk of such occurence is upon you, as it will differ from case to case.
+
+</details>
+
 ## Alternatives
 
 The mods in this list are just for reference and have not been tested.
@@ -122,7 +133,3 @@ The mods in this list are just for reference and have not been tested.
 - Minecraft chat via Discord using [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) or similar (on servers that have it) - the messages get transmitted to server as system messages which are not encrypted but also not reportable on Minecraft
 - [Discord](https://discord.com/) voice calls - [encrypted](https://support.discord.com/hc/en-us/articles/25968222946071-End-to-End-Encryption-for-Audio-and-Video) and already popular in Minecraft communities 
 - Any messaging platform's text/voice chat - may or may not be encrypted, but is inherintly separated from Minecraft chat and therefore unreportable there
-
-<hr>
-
-It might seem like a good idea to enable encryption wherever possible, but it really isn't. People in charge of moderating chat on third-party servers can simply mute or ban you if you send encrypted messages in public chat, be it for spam or specifically for trying to use encryption in case server owner wants to enforce chat reports. To assess the risk of such occurence is upon you, as it will differ from case to case.
