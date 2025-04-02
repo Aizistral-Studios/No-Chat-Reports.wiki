@@ -18,7 +18,7 @@ Users who have No Chat Reports on the client will get ![question mark on blue](h
 
 ### Vanilla server (not recommended)
 
-You can disable forced encryption with the instructions on "All 1.19+ backend servers" and use No Chat Reports on the client to prevent reportability.
+You can disable forced signing with the instructions on "All 1.19+ backend servers" and use No Chat Reports on the client to prevent reportability.
 
 No known method exists to protect normal chat server-side. [Consider using alternative chat methods](To-Encrypt-or-Not-to-Encrypt#alternatives).
 
