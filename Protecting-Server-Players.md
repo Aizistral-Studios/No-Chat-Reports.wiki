@@ -64,8 +64,9 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Quilt
 
-No Chat Reports is compatible since 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423) and no known alternatives exist.
-You can still disable forced signing for clients using "All 1.19+ backend servers" instructions above, but for preventing reporting entirely consider using another mod loader, such as Fabric.
+No Chat Reports is incompatible since Minecraft 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423) and no known alternatives exist.
+
+You can still disable forced signing for clients using "All 1.19+ backend servers" instructions above, but for preventing reporting entirely, consider using another mod loader, such as Fabric.
 
 ### Offline mode servers
 
