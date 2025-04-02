@@ -1,9 +1,11 @@
-As of release 1.19.2-v1.13.0 No Chat Report offers new client-sided feature - chat encryption. You can encrypt messages you exchange with other people using a secret key, preventing eavesdropping and effectively alleviating the danger of chat reporting.
+**As of 1.21.5-v2.12.0, text encryption was removed from the mod due to issues and lack of maintenance.** 
 
-**As of 1.21.5-v2.12.0, this feature was removed due to issues and lack of maintenance.** Historic information can be viewed by clicking the spoiler tag below.
+Historic information can be viewed by clicking the spoiler tag below, otherwise see the alternatives.
 
 <details>
 <summary>Information about encryption in mod versions v1.13.0 to v2.11.0</summary>
+
+As of release 1.19.2-v1.13.0 No Chat Report offers new client-sided feature - chat encryption. You can encrypt messages you exchange with other people using a secret key, preventing eavesdropping and effectively alleviating the danger of chat reporting.
 
 ## How to use
 Encryption can be configured by right-clicking on the button No Chat Reports adds in the right corner of the chat screen:
