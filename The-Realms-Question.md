@@ -18,7 +18,7 @@ To add insult to the injury - it is already evident that "Community Guidelines" 
 
 ## Final Solution
 
-If you absolutely *must* play on Realms for whatever reason, you can leverage No Chat Report's chat encryption as means of protecting yourself against monitoring and reporting. See [To Encrypt or Not To Encrypt - Realms](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/To-Encrypt-or-Not-to-Encrypt#user-content-realms-section).
+If you absolutely *must* play on Realms for whatever reason, you can use alternative chat methods as means of protecting yourself against monitoring and reporting. See [To Encrypt or Not To Encrypt - Alternatives](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/To-Encrypt-or-Not-to-Encrypt#alternatives).
 
 However, the best possible solution is to abandon Realms altogether, in favor of using more conventional hosting services that give you full control over your server.
 
