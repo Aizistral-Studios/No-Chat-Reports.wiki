@@ -64,7 +64,7 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://i.i
 
 ### Quilt
 
-Not compatible since 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423). Consider using another mod platform, such as Fabric.
+Not compatible since 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423). Consider using another mod loader, such as Fabric.
 
 ### Offline mode servers
 
