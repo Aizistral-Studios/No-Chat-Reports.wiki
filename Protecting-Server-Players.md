@@ -16,6 +16,12 @@ Set `enforce-secure-profile` to `false` in _server.properties_.
 
 Users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
+### Vanilla server (not recommended)
+
+You can disable forced encryption with the instructions on "All 1.19+ backend servers" and use No Chat Reports on the client to prevent reportability.
+
+No known method exists to protect normal chat server-side. [Consider using alternative chat methods](To-Encrypt-or-Not-to-Encrypt#alternatives).
+
 ### Velocity
 
 Set `force-key-authentication` to `false` in _velocity.toml_.
@@ -62,24 +68,23 @@ Install the same [No Chat Reports](https://www.curseforge.com/minecraft/mc-mods/
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
-### Quilt
+### Quilt (not recommended)
 
 No Chat Reports is incompatible since Minecraft 1.20 due to [#423](https://github.com/Aizistral-Studios/No-Chat-Reports/issues/423) and no known alternatives exist.
 
 You can still disable forced signing for clients using "All 1.19+ backend servers" instructions above, but for preventing reporting entirely, consider using another mod loader, such as Fabric.
 
-### Offline mode servers
+### Offline mode servers (not recommended)
 
 Offline mode (`online-mode=false`) prevents vanilla clients from signing (and therefore reporting) messages. However, it also allows anyone to impersonate others by logging in with any username, so it is not recommended. You can install plugins like AuthMe to prevent players from impersonating others.
 
 Users who have No Chat Reports on the client will get a ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) icon near chat input box.
 
-### Minecraft Realms
+### Minecraft Realms (not recommended)
 
 [Mojang monitors all chats in Realms](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE) and if you are found to violate [Minecraft's Community Standards](https://www.minecraft.net/en-us/community-standards) - even with consensus between chat participants - you _will_ be banned, temporarily or permanently, from all multiplayer services.
 
-- The most seamless option to circumvent that is to [encrypt your chat with No Chat Reports](To-Encrypt-or-Not-To-Encrypt#realms).
-- [There is also a workaround datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) where you can use a book to chat, but all messages typed to chatbox directly are monitored and reportable.
+- [Consider using alternative chat methods](To-Encrypt-or-Not-to-Encrypt#alternatives).
 - [Consider getting a real host](https://bisecthosting.com/AIZISTRAL) to avoid surveillance altogether (use promocode AIZISTRAL for 25% off first month).
 
 Users who have No Chat Reports on the client will get a ![red eye](https://i.ibb.co/dgdzzkW/realms.png) icon near chat input box.
