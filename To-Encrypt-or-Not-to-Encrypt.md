@@ -124,7 +124,7 @@ The mods in this list are just for reference and have not been tested.
 
 - [Message Encryption](https://modrinth.com/mod/message-encryption) (Fabric/Quilt 1.20+) - transmits private messages encrypted via a different server; both participants need the mod
 - [2b2t IRC Fabric](https://modrinth.com/mod/2b2t-irc-fabric) (Fabric 1.19.4-1.20.4) - allows using IRC chat in the 2b2t server (not encrypted)
-- [No More Chat Reports Datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) (Vanilla/Realms/any server 1.19.2) - a server-side datapack that allows sending messages as system messages (not encrypted)
+- [No More Chat Reports Datapack](https://www.planetminecraft.com/data-pack/no-more-chat-reports-datapack/) (Vanilla/Realms/any server 1.19.2) - a server-side datapack that allows sending messages as system messages using books (not encrypted)
 - [Decotion IRC](https://www.curseforge.com/minecraft/mc-mods/devotion-irc) (Forge 1.11-1.12.2) - allows using IRC chat in Minecraft (not encrypted)
 - [Purple IRC](https://www.curseforge.com/minecraft/mc-mods/purpleirc) (Forge 1.7.10-1.12.2) - allows using IRC chat in Minecraft (not encrypted)
 - [TwitchTV IRC Mod Reborn](https://www.curseforge.com/minecraft/mc-mods/twitchtv-irc-mod-reborn) (Forge 1.4.6-1.6.2) - allows using Twitch chat in Minecraft (not encrypted)
