@@ -1,1 +1,1 @@
-&copy; 2023-2025 Aizistral. All contents of this wiki are available under [WTFPL](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.2-Fabric/LICENSE) license.
+&copy; 2023-2026 Aizistral. All contents of this wiki are available under [WTFPL](https://github.com/Aizistral-Studios/No-Chat-Reports/blob/1.19.2-Fabric/LICENSE) license.
