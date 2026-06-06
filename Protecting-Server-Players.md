@@ -44,7 +44,7 @@ Set `enforce_secure_profile` to `false` in _config.yml_.
 
 If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) icon near chat input box.
 
-### Paper/Purpur/Pufferfish
+### Paper/Purpur/Pufferfish/Folia
 
 Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat` and `send-prevents-chat-reports-to-client` are set to `true` inside the FreedomChat's config folder.
 
