@@ -116,6 +116,7 @@ The mods in this list are just for reference and have not been tested.
 
 - [SecureChat](https://modrinth.com/mod/securechat) (Fabric 1.20.4+) - implements encryption to chat
 - [ChatEncryption](https://www.curseforge.com/minecraft/mc-mods/chatencryption) (Forge 1.11.2-1.12.2) - implements encryption to chat via a prefix
+- [Find more mods on Modrinth](https://modrinth.com/discover/mods?q=chat+encrypt&s=updated)
 
 ### Voice chat
 
