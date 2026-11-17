@@ -56,11 +56,15 @@ Currently, there are 6 safety levels:
 
 ![image](https://user-images.githubusercontent.com/47505981/183674959-f0d6ec40-a60d-4828-a4dc-24018b41a323.png)
 
+Since Minecraft 1.19.3, the `(!)` icon is removed and the left bar is gray, like system messages.
+
 ### <u>**Option:**</u> `hideModifiedMessageIndicators`<br>
 **Side:** Client<br>
 **Description:** Prevents the client from displaying "Modified" indicators, in the form of yellow bar to the left and `(?)` icon to the right of chat message:
 
 ![image](https://user-images.githubusercontent.com/47505981/183676903-9ec1b2e6-bc95-4998-a898-eae90e9cb370.png)
+
+Since Minecraft 1.19.3, the bar and the `(?)` icon are gray.
 
 ### <u>**Option:**</u> `hideSystemMessageIndicators`<br>
 **Side:** Client<br>
