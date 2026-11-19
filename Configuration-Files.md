@@ -1,9 +1,12 @@
-No Chat Reports has four configuration files - `NCR-Client.json`, `NCR-ServerPreferences.json`, `NCR-Encryption.json` and `NCR-Common.json`, all of which are located in `NoChatReports` folder inside `config` folder in `.minecraft` directory or server installation directory. 
+No Chat Reports has three configuration files - `NCR-Client.json`, `NCR-ServerPreferences.json` and `NCR-Common.json`, all of which are located in `NoChatReports` folder inside `config` folder in `.minecraft` directory or server installation directory. 
 
 * `NCR-Client.json` contains options that are effective on client side, and thus it will not be generated on dedicated servers;
-* `NCR-ServerPreferences.json` stores signing mode preferences for individual servers, which can be configured in-game by clicking on safety status button in chat screen;
-* `NCR-Encryption.json` stores encryption settings, most of which can be tweaked with the help of in-game GUI. All encryption-related functionality is explained in a dedicated article, and thus those options will not be touched upon here: [To Encrypt or Not to Encrypt](To-Encrypt-or-Not-to-Encrypt).
+* `NCR-ServerPreferences.json` stores signing mode preferences for individual servers, which can be configured in-game by clicking on safety status button in chat screen. Like `NCR-Client.json`, it is not generated on dedicated servers;
 * `NCR-Common.json` contains options that affect server or both sides. Server options are present on client too since they are relevant when hosting LAN servers.
+
+Configuration files are only read when the game or server starts, so changes made to them by hand take effect after a restart.
+
+Mod versions that still supported chat encryption also had `NCR-Encryption.json` file; see [To Encrypt or Not to Encrypt](To-Encrypt-or-Not-to-Encrypt).
 
 # Available Options
 
@@ -45,10 +48,10 @@ Currently, there are 6 safety levels:
 **Side:** Client<br>
 **Description:** Determines signing mode that is effective for servers without individual signing mode preference set. Currently there are 4 selectable modes:
 
-- **Always**<br>This mode automatically enables message signing as soon as you enter the server, identically to how vanilla client would.
-- **Never**<br>In this mode messages are never signed, and all server requests to sign them are ignored.
-- **Prompt**<br>In this mode messages are not signed by default, but if server demands signing - you will be shown a pop-up screen where you can enable signing for one session.
-- **On Demand**<br>Similar to prompt mode, but instead of showing pop-up screen signing will just be enabled automatically as soon as server demands it.
+- **Always** (`ALWAYS`)<br>This mode automatically enables message signing as soon as you enter the server, identically to how vanilla client would.
+- **Never** (`NEVER`)<br>In this mode messages are never signed, and all server requests to sign them are ignored.
+- **Prompt** (`PROMPT`)<br>In this mode messages are not signed by default, but if server demands signing - you will be shown a pop-up screen where you can enable signing for one session.
+- **On Demand** (`ON_DEMAND`)<br>Similar to prompt mode, but instead of showing pop-up screen signing will just be enabled automatically as soon as server demands it.
 
 ### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
 **Side:** Client<br>
@@ -90,18 +93,9 @@ Since Minecraft 1.19.3, the bar and the `(?)` icon are gray.
 **Side:** Client<br>
 **Description:** If enabled and `disableTelemetry` is set to true - removes telemetry button from vanilla options menu.
 
-### <u>**Option:**</u> `showReloadButton`<br>
+### <u>**Option:**</u> `skipRealmsWarning`<br>
 **Side:** Client<br>
-**Description:** Adds a button for config reloading to Multiplayer menu:
-![image](https://user-images.githubusercontent.com/47505981/183684884-97aa2a34-84ea-4717-8e8a-dcd81e1ad6f5.png)
-
-### <u>**Option:**</u> `whitelistedServers`<br>
-**Side:** Client<br>
-**Description:** Contains servers for which "Unsafe Server" warning screen should never display. Servers are added to this list automatically when you check "Do not show again for this server" box in that screen. Format is that of a common JSON array, each entry is a string that is formatted as `<server-ip>:<port>`.
-
-### <u>**Option:**</u> `whitelistAllServers`<br>
-**Side:** Client<br>
-**Description:** Makes the mod behave as if all servers were added to `whitelistedServers` list.
+**Description:** Prevents the client from displaying warning screen when opening Realms menu. This is enabled automatically when you check "Don't show again" box in that screen.
 
 ### <u>**Option:**</u> `verifiedIconEnabled`<br>
 **Side:** Client<br>
@@ -122,18 +116,32 @@ Since Minecraft 1.19.3, the bar and the `(?)` icon are gray.
 
 ### <u>**Option:**</u> `showNCRButton`<br>
 **Side:** Client<br>
-**Description:** Adds a button that toggles most of the mod's client-sided functionality to multiplayer menu:
+**Description:** Adds a button that completely enables or disables the mod to multiplayer menu; see `enableMod`. The button is always shown while the mod is disabled:
 ![image](https://user-images.githubusercontent.com/47505981/190242389-ad0741d8-e5f7-48ea-aec2-85c9a0f6ef71.png)
 
 ### <u>**Option:**</u> `enableMod`<br>
-**Side:** Client<br>
-**Description:** Responsible for enabling most of the mod's client-sided functionality; see `showNCRButton`.
+**Side:** Both<br>
+**Description:** Completely enables or disables the mod, on client and dedicated server alike. Changing this option only takes effect after the game or server is restarted. While the mod is disabled, all of its functionality is suppressed, with the exception of toggle button in multiplayer menu; see `showNCRButton`.
+
+In builds released before November 2026 (those without `MC` prefix in their version) this option was located in `NCR-Client.json`, only affected most of the mod's client-sided functionality and took effect immediately. Its value from `NCR-Client.json` is not carried over.
 
 ### <u>**Option:**</u> `hideSigningRequestMessage`<br>
 **Side:** Client<br>
-**Description:** Hides message that shows up when server reject unsigned chat message, in cases where No Chat Reports sucessfully intercepts it to show "Chat Signing Requested" screen.
+**Description:** Hides message that shows up when server rejects unsigned chat message, in cases where No Chat Reports successfully intercepts it to show "Chat Signing Requested" screen.
 
 # Removed Options
+
+### <u>**Option:**</u> `showReloadButton`<br>
+**Side:** Client<br>
+**Description:** Added a button for config reloading to Multiplayer menu. Removed in November 2026 builds, since configuration files are now only read at startup.
+
+### <u>**Option:**</u> `whitelistedServers`<br>
+**Side:** Client<br>
+**Description:** Contained servers for which "Unsafe Server" warning screen should never display. Removed in 1.19.3-v1.18.0, where it was replaced by signing mode preferences.
+
+### <u>**Option:**</u> `whitelistAllServers`<br>
+**Side:** Client<br>
+**Description:** Made the mod behave as if all servers were added to `whitelistedServers` list. Removed in 1.19.3-v1.18.0 along with that list.
 
 ### <u>**Option:**</u> `versionEasterEgg`<br>
 **Side:** Client<br>
