@@ -10,7 +10,7 @@ However, if you receive a different message and it only appears when joining a s
 
 ### How it happened
 
-1. If you used No Chat Reports, then you very likely had one of those icons on the bottom right of the chatbox: ![red eye](https://i.ibb.co/dgdzzkW/realms.png) (Realms) or ![red ⚠️](https://i.ibb.co/zSt7bRL/insecure.png) (chat reporting enabled). 
+1. If you used No Chat Reports, then you very likely had one of those icons on the bottom right of the chatbox: ![red eye](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-realms.png) (Realms) or ![red ⚠️](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-insecure.png) (chat reporting enabled). 
    * If you didn't use the mod before the ban, then you could've received it on any server you've joined.
 2. In that server you said something that fell into [any of the report categories](https://help.minecraft.net/hc/en-us/articles/7149823936781-Player-Reporting-in-Minecraft-Java-Edition#article-container). 
 3. Someone reported you for the reason you see in the ban message, or [Mojang monitored your Realms chat and took action proactively](https://help.minecraft.net/hc/en-us/articles/8047895358605-Our-Commitment-to-Player-Safety#h_01G95X76WR1PM97XBXDE7G25KE).

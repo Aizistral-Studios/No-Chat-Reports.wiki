@@ -34,15 +34,15 @@ Mod versions that still supported chat encryption also had `NCR-Encryption.json`
 **Side:** Client<br>
 **Description:** Allows the client to display server safety status in bottom-right corner of chat screen. The icon is hoverable for additional information:
 
-![image](https://user-images.githubusercontent.com/47505981/183674427-c399846e-09ac-4c22-8734-c52c04192cc9.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-tooltip.png)
 
 Currently, there are 6 safety levels:
-1. ![question mark on blue](https://i.ibb.co/7yzN1XQ/unknown.png) **Unknown.** The state of chat reporting is not yet known, you must send one message for No Chat Reports to detect it.
-2. ![green ✅](https://i.ibb.co/j5GQHJS/secure.png) **Secure.** The server has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
-3. ![yellow ℹ️](https://i.ibb.co/R68yyf7/warning.png) **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
-4. ![red ⚠️](https://i.ibb.co/zSt7bRL/insecure.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
-5. ![red eye](https://i.ibb.co/dgdzzkW/realms.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
-6. ![exclamation on black-purple](https://i.ibb.co/j6rCZZ5/bugged.png) **Undefined.** Likely indicates that mod has encountered a bug, [please report it](https://github.com/Aizistral-Studios/No-Chat-Reports/issues) and include your logs.
+1. ![question mark on blue](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unknown.png) **Unknown.** The state of chat reporting is not yet known, you must send one message for No Chat Reports to detect it.
+2. ![green ✅](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-secure.png) **Secure.** The server has No Chat Reports installed, or prevents chat reporting on entire server in some other way.
+3. ![yellow ℹ️](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unintrusive.png) **Unintrusive.** Server itself does not prevent chat reports, but has `enforce-secure-profile` disabled and allows players to send unsigned messages. Players on vanilla clients are still at risk, but No Chat Reports can protect you and them if installed on client.
+4. ![red ⚠️](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-insecure.png) **Insecure.** Server does not prevent chat reports and has `enforce-secure-profile` enabled, not allowing anyone to send unsigned messages. Every message you send can be reported.
+5. ![red eye](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-realms.png) **Realms.** Realms enforces chat signing and monitors all chat, taking actions against players even if nobody reports others.
+6. ![exclamation on black-purple](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-undefined.png) **Undefined.** Likely indicates that mod has encountered a bug, [please report it](https://github.com/Aizistral-Studios/No-Chat-Reports/issues) and include your logs.
 
 ### <u>**Option:**</u> `defaultSigningMode`<br>
 **Side:** Client<br>
@@ -55,31 +55,31 @@ Currently, there are 6 safety levels:
 
 ### <u>**Option:**</u> `hideInsecureMessageIndicators`<br>
 **Side:** Client<br>
-**Description:** Prevents the client from displaying "Not Secure" indicators, in the form of red bar to the left and `(!)` icon to the right of chat message:
+**Description:** Prevents the client from displaying "Not Secure" indicators, in the form of gray bar to the left of chat message:
 
-![image](https://user-images.githubusercontent.com/47505981/183674959-f0d6ec40-a60d-4828-a4dc-24018b41a323.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/indicator-insecure.png)
 
-Since Minecraft 1.19.3, the `(!)` icon is removed and the left bar is gray, like system messages.
+Before Minecraft 1.19.3, the bar was red and accompanied by `(!)` icon to the right of chat message.
 
 ### <u>**Option:**</u> `hideModifiedMessageIndicators`<br>
 **Side:** Client<br>
-**Description:** Prevents the client from displaying "Modified" indicators, in the form of yellow bar to the left and `(?)` icon to the right of chat message:
+**Description:** Prevents the client from displaying "Modified" indicators, in the form of gray bar to the left and `(?)` icon to the right of chat message:
 
-![image](https://user-images.githubusercontent.com/47505981/183676903-9ec1b2e6-bc95-4998-a898-eae90e9cb370.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/indicator-modified.png)
 
-Since Minecraft 1.19.3, the bar and the `(?)` icon are gray.
+Before Minecraft 1.19.3, the bar and the `(?)` icon were yellow.
 
 ### <u>**Option:**</u> `hideSystemMessageIndicators`<br>
 **Side:** Client<br>
 **Description:** Prevents the client from displaying special indicators for system messages, in the form of gray bar to the left:
 
-![image](https://user-images.githubusercontent.com/47505981/183677320-60dcec60-4871-4cf9-8241-a1be9757f4a5.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/indicator-system.png)
 
 ### <u>**Option:**</u> `hideWarningToast`<br>
 **Side:** Client<br>
 **Description:** Removes a warning toast that is displayed when entering servers with disabled `enforce-secure-profile`:
 
-![image](https://user-images.githubusercontent.com/47505981/183680550-d9bc58f3-f93f-4ee6-bd34-d2879bdfb96a.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/warning-toast.png)
 
 ### <u>**Option:**</u> `alwaysHideReportButton`<br>
 **Side:** Client<br>
@@ -95,12 +95,14 @@ Since Minecraft 1.19.3, the bar and the `(?)` icon are gray.
 
 ### <u>**Option:**</u> `skipRealmsWarning`<br>
 **Side:** Client<br>
-**Description:** Prevents the client from displaying warning screen when opening Realms menu. This is enabled automatically when you check "Don't show again" box in that screen.
+**Description:** Prevents the client from displaying warning screen when opening Realms menu. This is enabled automatically when you check "Don't show again" box in that screen:
+
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/realms-warning.png)
 
 ### <u>**Option:**</u> `verifiedIconEnabled`<br>
 **Side:** Client<br>
 **Description:** Allows the mod to display special icon in multiplayer menu for servers that have No Chat Reports or some other anti-chat-reporting measures installed:
-![image](https://user-images.githubusercontent.com/47505981/187044350-de89ebcf-c391-4941-aadd-899279694520.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/verified-icon.png)
 
 ### <u>**Option:**</u> `verifiedIconOffsetX`<br>
 **Side:** Client<br>
@@ -117,7 +119,7 @@ Since Minecraft 1.19.3, the bar and the `(?)` icon are gray.
 ### <u>**Option:**</u> `showNCRButton`<br>
 **Side:** Client<br>
 **Description:** Adds a button that completely enables or disables the mod to multiplayer menu; see `enableMod`. The button is always shown while the mod is disabled:
-![image](https://user-images.githubusercontent.com/47505981/190242389-ad0741d8-e5f7-48ea-aec2-85c9a0f6ef71.png)
+![image](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/ncr-button.png)
 
 ### <u>**Option:**</u> `enableMod`<br>
 **Side:** Both<br>
