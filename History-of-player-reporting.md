@@ -3,7 +3,7 @@
   * [22w17a](https://minecraft.wiki/w/Java_Edition_22w17a#Gameplay) introduced the concept of signed messages, which is a verification method that ensures each message was sent by that user and not the server. It also added a toggle for servers to prevent entering players who did not sign theirs, though the option was disabled by default.
   * [22w18a](https://minecraft.wiki/w/Java_Edition_22w18a#General) started signing the messages sent by `/say`, `/msg`, `/teammsg`, and `/me`.
   * [22w19a](https://minecraft.wiki/w/Java_Edition_22w19a#General) added an option for players to hide messages by other players who did not sign their messages.
-  * Some snapshot also introduced a way to modify chat messages by filtering words, [presumably for Realms](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-Questions#does-java-edition-have-a-profanity-filter).
+  * Some snapshot also introduced a way to modify chat messages by filtering words, [presumably for Realms](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-questions-FAQ#does-java-edition-have-a-profanity-filter).
 * **1.19.1**
   * [22w24a](https://minecraft.wiki/w/Java_Edition_22w24a#General) introduced the chat reporting interface.
   * [1.19.1-pre.1](https://minecraft.wiki/w/Java_Edition_1.19.1_Pre-release_1#General) introduced account-wide bans.
@@ -29,7 +29,7 @@
     * As of 2023-09-28, other servers and plugins are likely not aware of the change, as even Hypixel still hides the toast.
 * **1.20.2**
   * [23w32a](https://minecraft.wiki/w/Java_Edition_23w32a) made clients no longer disconnect when receiving invalid chat messages, instead a placeholder message will be shown in chat.
-  * [23w33a](https://minecraft.wiki/w/Java_Edition_23w33a) added [skin and username reporting](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Skin-Username-Reporting), removed "impersonation" as a report category and added "generic" report category.
+  * [23w33a](https://minecraft.wiki/w/Java_Edition_23w33a) added [skin and username reporting](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Skin-and-username-reporting-FAQ), removed "impersonation" as a report category and added "generic" report category.
 * **2023-11-07** - [Mojang announced the Official Minecraft Server List](https://www.minecraft.net/en-us/article/the-official-minecraft-server-list-live), which features [the "Beacon of Safety badge"](https://findmcserver.com/parents#features) that requires the server to have chat reporting, profanity filter and a manual review by the site's admins. No Java Edition servers have the badge yet.
 * [**1.21.5-pre2**](https://minecraft.wiki/w/Java_Edition_1.21.5_Pre-Release_1#General) - implemented some changes for clientside exploit prevention (against servers sending messages with incorrect timestamps)
 * **2025-07-28** - Xbox [announced age verification in the UK](https://news.xbox.com/en-us/2025/07/28/xbox-age-verification-uk/) and "more regions in the future". On UK this will take effect from February 2026. Exact behavior on Java Edition remains to be seen.
