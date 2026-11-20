@@ -2,7 +2,7 @@
 
 In [Minecraft 1.19.1](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-19-1) and up, players can report other players' chat messages to Mojang, which may result in a temporary or permanent ban from all multiplayer servers, on all versions of Minecraft: Java Edition.
 
-Technically, "chat reportability" would be a more accurate phrase than "chat reporting", as no server [except Realms](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-Questions#does-mojang-monitor-my-chats) reports any chat to Mojang automatically. However, in the Minecraft community the term "chat reporting" was coined and is now better understood.
+Technically, "chat reportability" would be a more accurate phrase than "chat reporting", as no server [except Realms](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-questions-FAQ#does-mojang-monitor-my-chats) reports any chat to Mojang automatically. However, in the Minecraft community the term "chat reporting" was coined and is now better understood.
 
 ### How are reports created?
 
@@ -25,7 +25,7 @@ Technically, "chat reportability" would be a more accurate phrase than "chat rep
 
 ### Why is chat reporting controversial?
 
-Because the current implementation of it is vaguely described, sustainability is not guaranteed and ethics are questionable. [Skin/username reports have different concerns - see here](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Skin-Username-Reporting).
+Because the current implementation of it is vaguely described, sustainability is not guaranteed and ethics are questionable. [Skin/username reports have different concerns - see here](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Skin-and-username-reporting-FAQ).
 
 * **Banned from all multiplayer** - instead of getting punished on one server, you are getting punished on all, including Realms and others' LAN servers. Maybe you just got angry and swore at someone on one server and want to go to another to relax again? Nope, you can't do that.
 * **Some swearing is interpreted too strictly** - some swear words are interpreted as bannable offenses even if the players know each other and know that the other party will not get offended by it. [Read more about one user's experience from this post](https://old.reddit.com/r/Minecraft/comments/xfh3ee/suspended_from_playing_minecraft_for_swearing_in/).
@@ -51,7 +51,7 @@ Even if the server admins know your intent is positive/ethical/legal and have al
 
 ### Can I be banned without anyone reporting me?
 
-On Realms, yes. See [does Mojang monitor my chats](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-Questions#does-mojang-monitor-my-chats).
+On Realms, yes. See [does Mojang monitor my chats](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-questions-FAQ#does-mojang-monitor-my-chats).
 
 On public servers, no. You can be banned by server admins throughout the same server or server network, but multiplayer-wide bans as described here must still be initiated by a player reporting another player's individual messages, if the system is enabled on the server.
 
@@ -89,7 +89,7 @@ If core changes to the system will not be made, Mojang could still improve its c
 * Use less cryptic terminology in errors related to the system
 * Write a technical overview about the system's working so that users inclined would be able to read it from the official source
 
-That said, credit where credit due: [several technical issues have been fixed since 1.19.3 already](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/History), which made the experience smoother for users who do not prefer the system.
+That said, credit where credit due: [several technical issues have been fixed since 1.19.3 already](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/History-of-player-reporting), which made the experience smoother for users who do not prefer the system.
 
 This is a non-exhaustive list. People have posted more ideas in various Minecraft communities and the feedback site, search around.
 
@@ -104,7 +104,7 @@ Do what you always did.
 
 ### How does this affect Realms?
 
-See [does Mojang monitor my chats](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-Questions#does-mojang-monitor-my-chats).
+See [does Mojang monitor my chats](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Related-questions-FAQ#does-mojang-monitor-my-chats).
 
 ### Was player reporting possible at all before 1.19.1?
 
@@ -116,7 +116,7 @@ But it wasn't really an issue in the same way, because:
 * chat messages were not verifiable to be sent by the username next to them
 * ban system itself did not exist
 
-Therefore, it is unknown, how chat reports in the form were or are handled. Usernames and skins were/are probably handled [as in the newly introduced system](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Skin-Username-Reporting).
+Therefore, it is unknown, how chat reports in the form were or are handled. Usernames and skins were/are probably handled [as in the newly introduced system](https://github.com/Aizistral-Studios/No-Chat-Reports/wiki/Skin-and-username-reporting-FAQ).
 
 ### Where can I learn more about it?
 
