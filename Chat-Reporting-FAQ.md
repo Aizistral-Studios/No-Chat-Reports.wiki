@@ -1,5 +1,3 @@
-## Chat reporting FAQ
-
 ### What is chat reporting?
 
 In [Minecraft 1.19.1](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-19-1) and up, players can report other players' chat messages to Mojang, which may result in a temporary or permanent ban from all multiplayer servers, on all versions of Minecraft: Java Edition.
