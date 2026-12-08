@@ -34,6 +34,8 @@ Set `force-key-authentication` to `false` in _velocity.toml_.
 
 If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unintrusive.png) icon near chat input box.
 
+To prevent chat reports on the proxy itself, regardless of what the backend servers run, additionally install the Velocity jar of [NoChatReports-Server](https://github.com/PenguinTijn/NoChatReports-Server) (a community plugin, requires Velocity 4.0+ and Java 25+). With it, users who have No Chat Reports on the client will get a ![green ✅](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-secure.png) icon near chat input box.
+
 ### BungeeCord/Waterfall
 
 Set `enforce_secure_profile` to `false` in _config.yml_.
@@ -44,11 +46,15 @@ Set `enforce_secure_profile` to `false` in _config.yml_.
 
 If no other plugins are applied, users who have No Chat Reports on the client will get ![question mark on blue](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unintrusive.png) icon near chat input box.
 
+To prevent chat reports on the proxy itself, regardless of what the backend servers run, additionally install the BungeeCord jar of [NoChatReports-Server](https://github.com/PenguinTijn/NoChatReports-Server) (a community plugin, requires Java 21+). With it, users who have No Chat Reports on the client will get a ![green ✅](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-secure.png) icon near chat input box.
+
 ### Paper/Purpur/Pufferfish/Folia
 
 Install [FreedomChat](https://modrinth.com/mod/freedomchat) and ensure `rewrite-chat` and `send-prevents-chat-reports-to-client` are set to `true` inside the FreedomChat's config folder.
 
 If the config is set, users will get a ![green ✅](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-secure.png) icon near chat input box.
+
+Alternatively, install the Bukkit jar of [NoChatReports-Server](https://github.com/PenguinTijn/NoChatReports-Server) (a community plugin, requires Java 25+). It works with its default config and gives users the same ![green ✅](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-secure.png) icon.
 
 #### Leaves (paper downstream)
 
@@ -61,6 +67,8 @@ Users who have No Chat Reports on the client will get a ![green ✅](https://raw
 Install [Liberated Chat](https://modrinth.com/plugin/liberated-chat).
 
 Users who have No Chat Reports on the client will get ![question mark on blue](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unknown.png) icon on join and, after sending the first chat message, ![yellow ℹ️](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-unintrusive.png) icon near chat input box.
+
+Alternatively, install the Bukkit jar of [NoChatReports-Server](https://github.com/PenguinTijn/NoChatReports-Server) (a community plugin, requires Java 25+). With it, users who have No Chat Reports on the client will get a ![green ✅](https://raw.githubusercontent.com/wiki/Aizistral-Studios/No-Chat-Reports/images/safety-secure.png) icon near chat input box.
 
 ### Fabric/Forge/NeoForge
 
